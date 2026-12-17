@@ -104,14 +104,14 @@ export const translations = {
       github: {
         name: 'GitHub',
         desc: 'Aquí subiré mis primeros proyectos.',
-        value: 'Perfil pendiente',
+        value: 'Ver perfil',
       },
       whatsapp: {
         name: 'WhatsApp',
         desc: 'Contacto directo y rápido.',
         value: 'Pendiente de añadir',
       },
-      pendingNote: 'Los enlaces se activarán cuando los perfiles estén listos.',
+      pendingNote: 'GitHub ya está disponible. Discord y WhatsApp se habilitarán cuando se añadan los enlaces correctos.',
     },
     footer: {
       rights: 'Todos los derechos reservados.',
@@ -284,14 +284,14 @@ export const translations = {
       github: {
         name: 'GitHub',
         desc: 'This is where my first projects will live.',
-        value: 'Profile pending',
+        value: 'View profile',
       },
       whatsapp: {
         name: 'WhatsApp',
         desc: 'Direct and quick contact.',
         value: 'To be added',
       },
-      pendingNote: 'Links will go live once the profiles are ready.',
+      pendingNote: 'GitHub is available now. Discord and WhatsApp will be enabled once their correct links are added.',
     },
     footer: {
       rights: 'All rights reserved.',
@@ -366,7 +366,7 @@ export const translations = {
 export type Translations = typeof translations.es;
 
 export const CONTACT_LINKS = {
-  github: '',
+  github: 'https://github.com/InochiNoYume',
   discord: '',
   whatsapp: '',
 };
