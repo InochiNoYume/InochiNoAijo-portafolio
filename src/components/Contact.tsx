@@ -21,8 +21,6 @@ export default function Contact() {
       available: true,
       href: 'https://github.com/InochiNoYume',
     },
-    {
-    },
   ];
 
   return (
@@ -38,7 +36,7 @@ export default function Contact() {
               ? 'Puedes encontrarme en Discord o revisar mis repositorios y actividad pública en GitHub.'
               : 'You can find me on Discord or explore my repositories and public activity on GitHub.'}
           </p>
-          <div className="mt-9 grid w-full gap-3 text-left sm:grid-cols-3">
+          <div className="mt-9 grid w-full gap-3 text-left sm:grid-cols-2">
             {channels.map(({ name, description, icon: Icon, available, href }) => {
               const content = (
                 <>
