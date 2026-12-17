@@ -13,7 +13,7 @@ export const translations = {
       greeting: 'Hola, soy',
       tagline: 'Exploro el desarrollo de bots de Discord y herramientas para comunidades en línea. Aquí reúno mis avances y experimentos.',
       ctaProjects: 'Explorar mi enfoque',
-      ctaContact: 'Contacto próximamente',
+      ctaContact: 'Ver contacto',
       available: 'En formación',
       scroll: 'Desliza para explorar',
       statusLine: 'PROCESO PERSONAL / EN DESARROLLO',
@@ -33,7 +33,8 @@ export const translations = {
     },
     stack: {
       title: 'Stack y enfoque',
-      subtitle: 'Tecnologías y áreas que estoy explorando',
+      subtitle: 'Herramientas que estoy aprendiendo a utilizar',
+      note: 'Los niveles describen mi enfoque actual de aprendizaje; no son certificaciones ni una medida formal de dominio.',
       nodejs: {
         name: 'Node.js',
         desc: 'Entorno de ejecución que utilizo para desarrollar bots de Discord con JavaScript, trabajar con eventos y explorar la automatización.',
@@ -94,9 +95,9 @@ export const translations = {
     },
     contact: {
       title: 'Contacto',
-      subtitle: 'Un espacio que abriré más adelante',
-      intro: 'Esta sección se habilitará cuando tenga definidos los canales de contacto.',
-      pendingNote: 'Próximamente'
+      subtitle: 'Todavía no hay canales públicos disponibles',
+      intro: 'Cuando defina una vía de contacto, la publicaré aquí.',
+      pendingNote: 'En preparación'
     },
     footer: {
       rights: 'Todos los derechos reservados.',
@@ -183,7 +184,7 @@ export const translations = {
       greeting: "Hi, I'm",
       tagline: 'I explore Discord bot development and tools for online communities. This is where I collect my progress and experiments.',
       ctaProjects: 'Explore my focus',
-      ctaContact: 'Contact — coming soon',
+      ctaContact: 'View contact',
       available: 'Learning in progress',
       scroll: 'Scroll to explore',
       statusLine: 'PERSONAL PROCESS / IN PROGRESS',
@@ -193,7 +194,7 @@ export const translations = {
       subtitle: 'Who is behind the keyboard',
       p1: "I'm InochiNoAijo. I'm interested in building digital tools and exploring how software development can solve real needs for online communities.",
       p2: "Part of that interest is Discord: designing clear server structures and straightforward experiences for the people who use them.",
-      p3: "This space documents my learning without presenting ideas as finished projects or skills I'm still developing as mastered.",
+      p3: 'This portfolio documents what I am learning, what I have built and what I still need to improve.'
       highlights: {
         learning: 'Learning in progress',
         focus: 'JavaScript and Python',
@@ -203,7 +204,8 @@ export const translations = {
     },
     stack: {
       title: 'Stack & focus',
-      subtitle: 'Technologies and areas I am exploring',
+      subtitle: 'Tools I am learning to work with',
+      note: 'These labels describe my current learning focus; they are not certifications or formal skill ratings.',
       nodejs: {
         name: 'Node.js',
         desc: 'The runtime I use to build Discord bots with JavaScript, work with events and explore automation.',
@@ -264,9 +266,9 @@ export const translations = {
     },
     contact: {
       title: 'Contact',
-      subtitle: 'A space that will open later',
-      intro: "This section will be enabled when I've decided which contact channels to share.",
-      pendingNote: 'Coming soon'
+      subtitle: 'No public contact channels are available yet',
+      intro: 'I will publish a contact method here once I have chosen one to share.',
+      pendingNote: 'In preparation'
     },
     footer: {
       rights: 'All rights reserved.',
