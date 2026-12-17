@@ -85,8 +85,8 @@ export default function HomePage() {
           <div className="mt-5 grid gap-4 sm:grid-cols-3">
             {[
               { href: '/status', title: es ? 'Estado actual' : 'Current status', detail: es ? 'Temas que estoy explorando' : 'Topics I am exploring' },
-              { href: '/availability', title: es ? 'Disponibilidad' : 'Availability', detail: es ? 'Información por confirmar' : 'Details to be confirmed' },
-              { href: '/contact', title: es ? 'Contacto' : 'Contact', detail: es ? 'GitHub y futuras vías de contacto' : 'GitHub and future contact channels' },
+              { href: '/availability', title: es ? 'Disponibilidad' : 'Availability', detail: es ? 'Lun–Vie 10:00–19:00 · Sáb–Dom 12:00–18:00 (Chile)' : 'Mon–Fri 10 AM–7 PM · Sat–Sun 12–6 PM (Chile)' },
+              { href: '/contact', title: es ? 'Contacto' : 'Contact', detail: es ? 'WhatsApp, Discord y GitHub' : 'WhatsApp, Discord and GitHub' },
             ].map(item => (
               <a key={item.href} href={item.href} className="rounded-[1.45rem] border border-white/[0.09] bg-[#11131a]/75 p-5 transition hover:border-arcane-300/30 hover:bg-[#191722]/90">
                 <span className="block text-sm font-medium text-white">{item.title}</span>
