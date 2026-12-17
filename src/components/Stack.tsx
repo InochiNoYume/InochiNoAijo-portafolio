@@ -34,7 +34,7 @@ export default function Stack() {
   return (
     <section id="stack" className="relative px-4 py-24">
       <div className="mx-auto max-w-5xl">
-        <SectionHeading title={t.stack.title} subtitle={t.stack.subtitle} />
+        <SectionHeading index="02" label="DISCIPLINES" title={t.stack.title} subtitle={t.stack.subtitle} />
 
         <div className="grid gap-5 md:grid-cols-2">
           {langs.map((lang) => (
