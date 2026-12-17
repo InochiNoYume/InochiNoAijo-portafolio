@@ -1,5 +1,5 @@
 import { SectionHeading } from '@/components/SectionHeading';
-import { Hexagon, Terminal, ShieldCheck, LayoutGrid, UserPlus } from 'lucide-react';
+import { Hexagon } from 'lucide-react';
 import { useLang } from '@/i18n/LangContext';
 
 export default function Stack() {
@@ -20,12 +20,6 @@ export default function Stack() {
     },
   ];
 
-  const areas = [
-    { icon: Terminal, ...t.stack.areas.commands },
-    { icon: ShieldCheck, ...t.stack.areas.moderation },
-    { icon: LayoutGrid, ...t.stack.areas.structure },
-    { icon: UserPlus, ...t.stack.areas.welcome },
-  ];
 
   return (
     <section id="stack" className="relative px-4 py-24">
@@ -52,23 +46,7 @@ export default function Stack() {
           ))}
         </div>
 
-        <h3 className="mt-14 mb-6 text-center font-display text-xl font-semibold text-white">
-          {t.stack.areas.title}
-        </h3>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {areas.map(({ icon: Icon, name, desc }) => (
-            <div
-              key={name}
-              className="group rounded-2xl border border-white/10 bg-night-800/40 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-arcane-400/40 hover:bg-arcane-500/10"
-            >
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-arcane-500/15 transition-transform duration-300 group-hover:scale-110">
-                <Icon className="h-5 w-5 text-arcane-300" />
-              </div>
-              <h4 className="mt-4 font-semibold text-white">{name}</h4>
-              <p className="mt-2 text-xs leading-relaxed text-slate-400">{desc}</p>
-            </div>
-          ))}
-        </div>
+        <p className="mx-auto mt-8 max-w-2xl border-l border-arcane-400/50 pl-4 text-sm leading-7 text-slate-400">{t.stack.note}</p>
       </div>
     </section>
   );
