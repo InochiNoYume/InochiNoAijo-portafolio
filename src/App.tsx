@@ -32,6 +32,7 @@ function Site() {
   return (
     <>
       <VideoBackground />
+      <div className="relative z-10">
       <Navbar />
       <main id="main-content">
         <Hero />
@@ -42,6 +43,7 @@ function Site() {
         <Contact />
       </main>
       <Footer onOpenLegal={openLegal} />
+      </div>
     </>
   );
 }
