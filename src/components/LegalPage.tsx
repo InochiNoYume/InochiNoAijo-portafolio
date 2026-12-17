@@ -16,7 +16,7 @@ export default function LegalPage({ page, onBack }: LegalPageProps) {
     content.s2,
     content.s3,
     content.s4,
-    ...(page === 'terms' ? [t.terms.s5, t.terms.s6, t.terms.s7] : []),
+    ...(page === 'terms' ? [t.terms.s5, t.terms.s6, t.terms.s7, t.terms.s8] : []),
   ];
 
   useEffect(() => {
