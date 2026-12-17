@@ -1,5 +1,4 @@
 import type { ReactNode } from 'react';
-import { Link } from 'lucide-react';
 import { useLang } from '@/i18n/LangContext';
 
 export default function PageFrame({ index, eyebrow, title, description, children }: {
