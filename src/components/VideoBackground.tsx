@@ -36,7 +36,7 @@ export default function VideoBackground() {
 
   const showVideo = motionAllowed && videoReady && !videoFailed;
   return <div className="inochi-ambient pointer-events-none fixed inset-0 z-0 overflow-hidden bg-night-950" aria-hidden="true">
-    <div className="inochi-ambient__poster absolute inset-0" />
+    <div className={`inochi-ambient__poster absolute inset-0 transition-opacity duration-700 ${showVideo ? 'opacity-0' : 'opacity-[0.42]'}`} />
     <video
       ref={videoRef}
       className={`inochi-ambient__video absolute inset-0 h-full w-full object-cover object-center ${showVideo ? 'opacity-[0.44] sm:opacity-[0.50]' : 'opacity-0'}`}
@@ -45,8 +45,8 @@ export default function VideoBackground() {
       loop
       muted
       playsInline
-      preload="auto"
-      autoPlay
+      preload={motionAllowed ? 'auto' : 'none'}
+      autoPlay={motionAllowed}
       disablePictureInPicture
       onCanPlay={() => setVideoReady(true)}
       onPlaying={() => setVideoReady(true)}

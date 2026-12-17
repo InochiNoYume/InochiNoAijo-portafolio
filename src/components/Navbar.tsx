@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, X, Home, User, Layers, Radio, Clock3, Mail, FolderKanban, Route } from 'lucide-react';
+import { Menu, X, Home, User, Layers, Radio, Clock3, MessageCircle, FolderKanban, Route } from 'lucide-react';
 import { useLang } from '@/i18n/LangContext';
 import LanguageToggle from '@/i18n/LanguageToggle';
 
@@ -11,7 +11,7 @@ const ITEMS = [
  {href:'/journey',icon:Route,key:'journey'},
  {href:'/status',icon:Radio,key:'status'},
  {href:'/availability',icon:Clock3,key:'hours'},
- {href:'/contact',icon:Mail,key:'contact'},
+ {href:'/contact',icon:MessageCircle,key:'contact'},
 ] as const;
 
 export default function Navbar() {
