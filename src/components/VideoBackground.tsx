@@ -18,7 +18,11 @@ export default function VideoBackground() {
 
   useEffect(() => {
     const video = videoRef.current;
-    if (!video || !motionAllowed || videoFailed) return;
+    if (!video) return;
+    if (!motionAllowed || videoFailed) {
+      video.pause();
+      return;
+    }
     const mobile = window.matchMedia('(max-width: 640px)').matches;
     video.playbackRate = mobile ? 1.2 : 1.12;
     video.muted = true;
