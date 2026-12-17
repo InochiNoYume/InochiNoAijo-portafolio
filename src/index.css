@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-night-950 text-slate-200 font-body antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    @apply bg-arcane-500/40 text-white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-night-950;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-arcane-700/60 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-arcane-600;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-3xl border border-white/10 bg-night-800/40 backdrop-blur-xl;
+    box-shadow:
+      0 8px 32px rgba(10, 6, 18, 0.5),
+      inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+
+  .glow-ring {
+    box-shadow:
+      0 0 0 1px rgba(139, 92, 246, 0.25),
+      0 0 24px rgba(139, 92, 246, 0.18),
+      0 0 64px rgba(139, 92, 246, 0.08);
+  }
+
+  .text-shimmer {
+    background: linear-gradient(
+      110deg,
+      #c4a5f5 20%,
+      #f5f3ff 40%,
+      #c4a5f5 60%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 4s linear infinite;
+  }
+
+  .avatar-halo {
+    background: conic-gradient(from 180deg, rgba(139, 92, 246, 0.05), rgba(196, 165, 245, 0.42), rgba(91, 33, 182, 0.08), rgba(139, 92, 246, 0.05));
+    filter: blur(18px);
+    animation: haloRotate 10s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes haloRotate {
+  from {
+    transform: rotate(0deg) scale(0.96);
+  }
+  to {
+    transform: rotate(360deg) scale(1.04);
+  }
+}
