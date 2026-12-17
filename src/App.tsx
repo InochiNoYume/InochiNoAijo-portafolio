@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState, type ComponentType } from 'react';
+import { Component, lazy, Suspense, useEffect, useState, type ComponentType, type ErrorInfo, type ReactNode } from 'react';
 import { LangProvider, useLang } from '@/i18n/LangContext';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -21,6 +21,17 @@ const routes: Record<string, RouteComponent> = {
   '/': HomePage, '/about': AboutPage, '/stack': StackPage, '/projects': ProjectsPage,
   '/journey': JourneyPage, '/status': StatusPage, '/availability': HoursPage, '/contact': ContactPage,
 };
+
+class AppErrorBoundary extends Component<{ children: ReactNode }, { hasError: boolean }> {
+  state = { hasError: false };
+  static getDerivedStateFromError() { return { hasError: true }; }
+  componentDidCatch(error: Error, info: ErrorInfo) {
+    console.error('INOCHI application rendering error:', error, info.componentStack);
+  }
+  render() {
+    return this.state.hasError ? <ErrorPage code="500" /> : this.props.children;
+  }
+}
 
 function Site() {
   const { lang } = useLang();
@@ -71,11 +82,11 @@ function Site() {
     <VideoBackground />
     <div className="relative z-10 min-h-screen">
       <Navbar />
-      <Suspense fallback={<main className="flex min-h-[70vh] items-center justify-center px-6 pt-28"><p className="mono-label text-xs tracking-[0.2em] text-arcane-200">INOCHI — LOADING</p></main>}>
+      <AppErrorBoundary><Suspense fallback={<main className="flex min-h-[70vh] items-center justify-center px-6 pt-28"><p className="mono-label text-xs tracking-[0.2em] text-arcane-200">INOCHI — LOADING</p></main>}>
         {offline ? <ErrorPage code="503" /> : isLegal
           ? <LegalRoutePage page={path === '/terms' ? 'terms' : 'privacy'} />
           : Page ? <Page /> : <ErrorPage code={errorCode} />}
-      </Suspense>
+      </Suspense></AppErrorBoundary>
       <Footer onOpenLegal={(page) => {
         const destination = page === 'terms' ? '/terms' : '/privacy';
         window.history.pushState({}, '', destination);
