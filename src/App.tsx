@@ -43,6 +43,7 @@ function Site() {
 
       const url = new URL(anchor.href, window.location.href);
       if (url.origin !== window.location.origin) return;
+      if (url.pathname === window.location.pathname && url.hash) return;
 
       event.preventDefault();
       window.history.pushState({}, '', url.pathname);
