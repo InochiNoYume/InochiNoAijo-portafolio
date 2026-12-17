@@ -15,7 +15,7 @@ export default function HomePage() {
     <>
       <Hero />
       <main id="main-content" className="relative z-10 px-4 pb-28">
-        <section className="mx-auto max-w-6xl pt-12 md:pt-20">
+        <section id="home-sections" className="mx-auto max-w-6xl pt-12 md:pt-20">
           <div className="mb-9 flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="mono-label text-[10px] tracking-[0.24em] text-arcane-200">{es ? 'EXPLORAR INOCHI' : 'EXPLORE INOCHI'}</p>
