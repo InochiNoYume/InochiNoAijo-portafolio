@@ -47,11 +47,10 @@ export default function VideoBackground() {
         loop
         muted
         playsInline
-        preload="auto"
+        preload="metadata"
         disablePictureInPicture
         onError={() => setVideoFailed(true)}
       >
-        <source src={VIDEO_SOURCE} type="video/mp4" />
       </video>
 
       <div className="absolute inset-0 bg-[#101116]/50" />
