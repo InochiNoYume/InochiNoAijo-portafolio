@@ -12,9 +12,9 @@ const LANGUAGE_COOKIE = 'inochi-language';
 const COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
 
 function readSavedLanguage(): Lang {
-  if (typeof document === 'undefined') return 'en';
+  if (typeof document === 'undefined') return 'es';
   const match = document.cookie.match(/(?:^|; )inochi-language=(en|es)(?:;|$)/);
-  return match?.[1] === 'es' ? 'es' : 'en';
+  return match?.[1] === 'en' ? 'en' : 'es';
 }
 
 function saveLanguage(language: Lang) {
