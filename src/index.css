@@ -215,3 +215,11 @@
   from { transform: rotate(0deg) scale(.96); }
   to { transform: rotate(360deg) scale(1.04); }
 }
+
+@layer utilities {
+  /* Slate 500/600 are too dim for small text on the dark surfaces. */
+  .text-slate-500,
+  .text-slate-600 {
+    color: #8E9AAB;
+  }
+}
