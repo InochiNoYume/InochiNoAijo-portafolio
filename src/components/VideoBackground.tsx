@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-const VIDEO_SOURCE = '/videos/Madoka%20Magica%20-%20The%20Battle%20Pentagram%E3%80%8CTransformation%20Scene%20~%20Homura%20Akemi%E3%80%8D.mp4';
+const VIDEO_SOURCE = '/videos/homura.mp4';
 type NetworkInformation = { saveData?: boolean; effectiveType?: string; addEventListener?: (type: string, listener: () => void) => void; removeEventListener?: (type: string, listener: () => void) => void };
 type NavigatorWithConnection = Navigator & { connection?: NetworkInformation };
 
@@ -20,7 +20,7 @@ export default function VideoBackground() {
 
   useEffect(() => {
     const connection = (navigator as NavigatorWithConnection).connection;
-    const syncDataSaver = () => setDataSaver(Boolean(connection?.saveData || connection?.effectiveType === 'slow-2g' || connection?.effectiveType === '2g'));
+    const syncDataSaver = () => setDataSaver(Boolean(connection?.saveData));
     syncDataSaver();
     connection?.addEventListener?.('change', syncDataSaver);
     return () => connection?.removeEventListener?.('change', syncDataSaver);
@@ -56,7 +56,8 @@ export default function VideoBackground() {
   const showVideo = motionAllowed && !videoFailed && !dataSaver;
   return <div className="inochi-ambient pointer-events-none fixed inset-0 z-0 overflow-hidden bg-night-950" aria-hidden="true">
     <div className="absolute inset-0 bg-[linear-gradient(145deg,#101116_0%,#171520_48%,#0b0c11_100%)]" />
-    <video ref={videoRef} className={`inochi-ambient__video absolute inset-0 h-full w-full object-cover object-center ${showVideo ? 'opacity-[0.24] sm:opacity-[0.3]' : 'opacity-0'}`} src={VIDEO_SOURCE} poster="/images/images_(1).jpeg" loop muted playsInline preload="metadata" disablePictureInPicture onError={() => setVideoFailed(true)} />
+    <div className="inochi-ambient__poster absolute inset-0" />
+    <video ref={videoRef} className={`inochi-ambient__video absolute inset-0 h-full w-full object-cover object-center ${showVideo ? 'opacity-[0.34] sm:opacity-[0.4]' : 'opacity-0'}`} src={VIDEO_SOURCE} poster="/images/images_(1).jpeg" loop muted playsInline preload="metadata" autoPlay disablePictureInPicture onError={() => setVideoFailed(true)} />
     <div className="absolute inset-0 bg-[#101116]/45" />
     <div className="absolute inset-0 bg-gradient-to-b from-[#101116]/25 to-[#101116]/70" />
   </div>;
