@@ -1,15 +1,29 @@
-export function SectionHeading({ title, subtitle }: { title: string; subtitle: string }) {
+type SectionHeadingProps = {
+  title: string;
+  subtitle: string;
+  index?: string;
+  label?: string;
+};
+
+export function SectionHeading({
+  title,
+  subtitle,
+  index = '01',
+  label = 'FIELD NOTES',
+}: SectionHeadingProps) {
   return (
-    <div className="mb-10 max-w-2xl text-center md:text-left">
-      <div className="mb-4 flex items-center justify-center gap-3 md:justify-start">
-        <span className="h-px w-8 bg-arcane-400" />
-        <span className="text-[10px] font-semibold uppercase tracking-[0.32em] text-arcane-300">01 / signal</span>
+    <header className="section-heading mb-12 max-w-3xl">
+      <div className="mb-5 flex items-center gap-3">
+        <span className="font-mono text-[11px] tracking-[0.18em] text-arcane-300">{index}</span>
+        <span className="h-px w-10 bg-arcane-400/70" />
+        <span className="mono-label text-[10px]">{label}</span>
       </div>
-      <h2 className="font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
+      <h2 className="max-w-2xl font-display text-4xl font-semibold leading-[1.05] text-silver sm:text-5xl md:text-6xl">
         {title}
       </h2>
-      <div className="mx-auto mt-4 h-1 w-16 rounded-full bg-gradient-to-r from-arcane-500 to-arcane-300 md:mx-0" />
-      <p className="mt-4 text-sm leading-relaxed text-slate-400 md:text-base">{subtitle}</p>
-    </div>
+      <p className="mt-5 max-w-xl border-l border-arcane-400/50 pl-4 text-sm leading-7 text-steel md:text-base">
+        {subtitle}
+      </p>
+    </header>
   );
 }

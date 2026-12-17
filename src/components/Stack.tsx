@@ -1,85 +1,18 @@
-import { SectionHeading } from '@/components/SectionHeading';
-import { Hexagon, Terminal, ShieldCheck, LayoutGrid, UserPlus } from 'lucide-react';
+import { Bot, Hash, ShieldCheck, Users } from 'lucide-react';
 import { useLang } from '@/i18n/LangContext';
 
 export default function Stack() {
-  const { t } = useLang();
-
-  const langs = [
-    {
-      name: t.stack.nodejs.name,
-      desc: t.stack.nodejs.desc,
-      level: t.stack.nodejs.level,
-      color: 'text-emerald-400',
-      bar: 'bg-emerald-400',
-      pct: 70,
-    },
-    {
-      name: t.stack.python.name,
-      desc: t.stack.python.desc,
-      level: t.stack.python.level,
-      color: 'text-sky-400',
-      bar: 'bg-sky-400',
-      pct: 35,
-    },
-  ];
-
+  const { lang } = useLang();
+  const es = lang === 'es';
   const areas = [
-    { icon: Terminal, ...t.stack.areas.commands },
-    { icon: ShieldCheck, ...t.stack.areas.moderation },
-    { icon: LayoutGrid, ...t.stack.areas.structure },
-    { icon: UserPlus, ...t.stack.areas.welcome },
+    { icon: Bot, n: '01', title: es ? 'Desarrollo de bots' : 'Bot development', text: es ? 'Explorar comandos, eventos, respuestas, interacciones y funciones que permitan ampliar las posibilidades de un servidor.' : 'Exploring commands, events, responses, interactions and features that expand what a server can do.' },
+    { icon: Hash, n: '02', title: es ? 'Estructura de servidores' : 'Server structure', text: es ? 'Organizar canales y categorías con una lógica clara, cuidando los permisos y la navegación para distintos tipos de miembros.' : 'Organizing channels and categories with clear logic, thoughtful permissions and navigation for different members.' },
+    { icon: ShieldCheck, n: '03', title: es ? 'Moderación y registros' : 'Moderation & logs', text: es ? 'Conocer herramientas para mantener comunidades ordenadas: reglas, filtros, avisos y registros de actividad.' : 'Learning tools that help communities stay organized: rules, filters, notices and activity logs.' },
+    { icon: Users, n: '04', title: es ? 'Experiencia de comunidad' : 'Community experience', text: es ? 'Pensar en bienvenidas, roles, información útil y pequeños detalles que faciliten la integración de nuevos miembros.' : 'Considering welcome flows, roles, useful information and small details that help new members get involved.' },
   ];
-
-  return (
-    <section id="stack" className="relative px-4 py-24">
-      <div className="mx-auto max-w-5xl">
-        <SectionHeading title={t.stack.title} subtitle={t.stack.subtitle} />
-
-        <div className="grid gap-5 md:grid-cols-2">
-          {langs.map((lang) => (
-            <div
-              key={lang.name}
-              className="glass-panel group p-7 transition-all duration-500 hover:-translate-y-1 hover:border-arcane-400/40"
-            >
-              <div className="flex items-start justify-between">
-                <div className="flex items-center gap-3">
-                  <Hexagon className={`h-8 w-8 ${lang.color}`} strokeWidth={1.5} />
-                  <h3 className="font-display text-xl font-semibold text-white">{lang.name}</h3>
-                </div>
-                <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[10px] uppercase tracking-wider text-slate-400">
-                  {lang.level}
-                </span>
-              </div>
-              <p className="mt-4 text-sm leading-relaxed text-slate-400">{lang.desc}</p>
-              <div className="mt-5 h-1.5 overflow-hidden rounded-full bg-white/10">
-                <div
-                  className={`h-full rounded-full ${lang.bar} opacity-70 transition-all duration-1000 group-hover:opacity-100`}
-                  style={{ width: `${lang.pct}%` }}
-                />
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <h3 className="mt-14 mb-6 text-center font-display text-xl font-semibold text-white">
-          {t.stack.areas.title}
-        </h3>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {areas.map(({ icon: Icon, name, desc }) => (
-            <div
-              key={name}
-              className="group rounded-3xl border border-white/10 bg-night-800/40 p-6 backdrop-blur-md transition-all duration-500 hover:-translate-y-1 hover:border-arcane-400/40 hover:bg-arcane-500/10"
-            >
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-arcane-500/15 transition-transform duration-300 group-hover:scale-110">
-                <Icon className="h-5 w-5 text-arcane-300" />
-              </div>
-              <h4 className="mt-4 font-semibold text-white">{name}</h4>
-              <p className="mt-2 text-xs leading-relaxed text-slate-400">{desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
+  return <section id="stack" className="relative px-4 py-10 sm:py-16"><div className="mx-auto max-w-5xl">
+    <header className="mb-10 max-w-3xl"><p className="mono-label text-[10px] tracking-[0.24em] text-arcane-200">{es ? '02 / ÁREAS DE INTERÉS' : '02 / AREAS OF INTEREST'}</p><h2 className="mt-4 font-display text-3xl font-semibold text-white sm:text-4xl">{es ? 'Discord desde la estructura hasta la experiencia' : 'Discord, from structure to experience'}</h2><p className="mt-4 text-base leading-8 text-slate-300/80">{es ? 'Estas son áreas que estoy explorando y aprendiendo. No representan certificaciones ni un nivel profesional: muestran los temas que me interesa comprender y desarrollar mediante proyectos personales.' : 'These are areas I am exploring and learning about. They are not certifications or a professional skill rating; they show the topics I want to understand and develop through personal projects.'}</p></header>
+    <div className="grid gap-4 sm:grid-cols-2">{areas.map(({icon:Icon,n,title,text})=><article key={n} className="rounded-[1.6rem] border border-white/10 bg-gradient-to-br from-white/[0.065] to-[#11131a]/75 p-6 transition duration-300 hover:-translate-y-1 hover:border-arcane-300/30 sm:p-7"><div className="mb-7 flex items-center justify-between"><span className="mono-label text-[10px] tracking-[0.2em] text-slate-500">{n} — INOCHI</span><span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-arcane-300/20 bg-arcane-400/10 text-arcane-200"><Icon className="h-5 w-5"/></span></div><h3 className="font-display text-xl font-semibold text-white">{title}</h3><p className="mt-3 text-sm leading-7 text-slate-400">{text}</p></article>)}</div>
+    <p className="mt-7 rounded-2xl border-l-2 border-arcane-300/60 bg-white/[0.025] px-5 py-4 text-sm leading-7 text-slate-400">{es ? 'Las tecnologías y funciones concretas se añadirán cuando pueda describir con precisión qué he utilizado y qué he construido. Prefiero no publicar listas de habilidades o porcentajes sin fundamento.' : 'Specific technologies and features will be listed when I can accurately describe what I have used and built. I prefer not to publish unsupported skill lists or percentages.'}</p>
+  </div></section>;
 }

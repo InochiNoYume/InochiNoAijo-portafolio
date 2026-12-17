@@ -24,7 +24,7 @@ export default function LegalPage({ page, onBack }: LegalPageProps) {
   }, [page]);
 
   return (
-    <div className="relative min-h-screen px-4 pt-28 pb-16">
+    <main id="main-content" className="relative min-h-screen px-4 pt-28 pb-16">
       <div className="mx-auto max-w-3xl">
         <button
           onClick={onBack}
@@ -62,6 +62,6 @@ export default function LegalPage({ page, onBack }: LegalPageProps) {
           </div>
         </div>
       </div>
-    </div>
+    </main>
   );
 }
