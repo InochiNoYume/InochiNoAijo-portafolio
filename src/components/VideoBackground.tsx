@@ -39,7 +39,7 @@ export default function VideoBackground() {
     <div className="inochi-ambient__poster absolute inset-0" />
     <video
       ref={videoRef}
-      className={`inochi-ambient__video absolute inset-0 h-full w-full object-cover object-center ${showVideo ? 'opacity-[0.62] sm:opacity-[0.68]' : 'opacity-0'}`}
+      className={`inochi-ambient__video absolute inset-0 h-full w-full object-cover object-center ${showVideo ? 'opacity-[0.44] sm:opacity-[0.50]' : 'opacity-0'}`}
       src={VIDEO_SOURCE}
       poster="/images/images_(1).jpeg"
       loop
@@ -52,7 +52,7 @@ export default function VideoBackground() {
       onPlaying={() => setVideoReady(true)}
       onError={() => setVideoFailed(true)}
     />
-    <div className="absolute inset-0 bg-[#101116]/18" />
+    <div className="absolute inset-0 bg-[#101116]/24" />
     <div className="absolute inset-0 bg-gradient-to-b from-[#101116]/10 via-transparent to-[#101116]/35" />
   </div>;
 }
