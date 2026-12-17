@@ -15,7 +15,7 @@ export default function Contact() {
   return (
     <section id="contact" className="relative px-4 py-24">
       <div className="mx-auto max-w-4xl">
-        <SectionHeading title={t.contact.title} subtitle={t.contact.subtitle} />
+        <SectionHeading index="04" label="CONNECTION" title={t.contact.title} subtitle={t.contact.subtitle} />
 
         <div className="glass-panel p-6 md:p-10">
           <p className="mx-auto max-w-xl text-center leading-relaxed text-slate-300/90">
