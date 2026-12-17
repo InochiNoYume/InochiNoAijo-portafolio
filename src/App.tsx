@@ -1,57 +1,56 @@
-import { useState } from 'react';
+import { lazy, Suspense, useEffect, useState, type ComponentType } from 'react';
 import { LangProvider } from '@/i18n/LangContext';
-import VideoBackground from '@/components/VideoBackground';
 import Navbar from '@/components/Navbar';
-import Hero from '@/components/Hero';
-import About from '@/components/About';
-import Stack from '@/components/Stack';
-import Status from '@/components/Status';
-import Hours from '@/components/Hours';
-import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
-import LegalPage from '@/components/LegalPage';
+import VideoBackground from '@/components/VideoBackground';
 
-type LegalView = 'none' | 'terms' | 'privacy';
+const HomePage = lazy(() => import('@/pages/HomePage'));
+const AboutPage = lazy(() => import('@/pages/AboutPage'));
+const StackPage = lazy(() => import('@/pages/StackPage'));
+const ProjectsPage = lazy(() => import('@/pages/ProjectsPage'));
+const JourneyPage = lazy(() => import('@/pages/JourneyPage'));
+const StatusPage = lazy(() => import('@/pages/StatusPage'));
+const HoursPage = lazy(() => import('@/pages/HoursPage'));
+const ContactPage = lazy(() => import('@/pages/ContactPage'));
+const LegalRoutePage = lazy(() => import('@/pages/LegalRoutePage'));
+
+type RouteComponent = ComponentType;
+const routes: Record<string, RouteComponent> = {
+ '/': HomePage, '/about': AboutPage, '/stack': StackPage, '/projects': ProjectsPage,
+ '/journey': JourneyPage, '/status': StatusPage, '/availability': HoursPage,
+ '/contact': ContactPage,
+};
 
 function Site() {
-  const [legalView, setLegalView] = useState<LegalView>('none');
-
-  const openLegal = (page: 'terms' | 'privacy') => setLegalView(page);
-  const closeLegal = () => setLegalView('none');
-
-  if (legalView !== 'none') {
-    return (
-      <>
-        <VideoBackground />
-        <Navbar />
-        <LegalPage page={legalView} onBack={closeLegal} />
-      </>
-    );
-  }
-
-  return (
-    <>
-      <VideoBackground />
-      <div className="relative z-10">
-      <Navbar />
-      <main id="main-content">
-        <Hero />
-        <About />
-        <Stack />
-        <Status />
-        <Hours />
-        <Contact />
-      </main>
-      <Footer onOpenLegal={openLegal} />
-      </div>
-    </>
-  );
+ const [path,setPath]=useState(window.location.pathname.replace(/\/$/,'') || '/');
+ useEffect(()=>{
+  const onPop=()=>setPath(window.location.pathname.replace(/\/$/,'') || '/');
+  const onClick=(event:MouseEvent)=>{
+   const target=event.target as HTMLElement;
+   const anchor=target.closest('a');
+   if(!anchor || anchor.target==='_blank' || event.defaultPrevented || event.button!==0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+   const url=new URL(anchor.href,window.location.href);
+   if(url.origin!==window.location.origin || !url.pathname.startsWith('/')) return;
+   event.preventDefault();
+   window.history.pushState({},'',url.pathname);
+   setPath(url.pathname.replace(/\/$/,'') || '/');
+   window.scrollTo({top:0,behavior:'instant'});
+  };
+  window.addEventListener('popstate',onPop);
+  document.addEventListener('click',onClick);
+  return ()=>{window.removeEventListener('popstate',onPop);document.removeEventListener('click',onClick);};
+ },[]);
+ const isLegal=path==='/terms'||path==='/privacy';
+ const Page=routes[path];
+ return <>
+  {path==='/' && <VideoBackground/>}
+  <div className="relative z-10 min-h-screen">
+   <Navbar/>
+   <Suspense fallback={<main className="flex min-h-[70vh] items-center justify-center px-6 pt-28"><p className="mono-label text-xs tracking-[0.2em] text-arcane-200">INOCHI — LOADING</p></main>}>
+    {isLegal ? <LegalRoutePage page={path==='/terms'?'terms':'privacy'}/> : Page ? <Page/> : <main id="main-content" className="flex min-h-screen flex-col items-center justify-center px-6 pt-24 text-center"><p className="mono-label text-xs text-arcane-200">404 / NOT FOUND</p><h1 className="mt-4 font-display text-4xl font-semibold text-white">404</h1><a href="/" className="mt-6 rounded-full border border-white/15 px-5 py-3 text-sm text-slate-200">Volver al inicio</a></main>}
+   </Suspense>
+   <Footer onOpenLegal={(page)=>{const destination=page==='terms'?'/terms':'/privacy';window.history.pushState({},'',destination);setPath(destination);window.scrollTo({top:0,behavior:'instant'});}}/>
+  </div>
+ </>;
 }
-
-export default function App() {
-  return (
-    <LangProvider>
-      <Site />
-    </LangProvider>
-  );
-}
+export default function App(){return <LangProvider><Site/></LangProvider>;}
