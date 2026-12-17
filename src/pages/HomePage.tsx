@@ -1,3 +1,4 @@
+import { ArrowUpRight, BookOpen, Bot, Compass, Github, MessagesSquare } from 'lucide-react';
 import Hero from '@/components/Hero';
 import { useLang } from '@/i18n/LangContext';
 
@@ -5,23 +6,69 @@ export default function HomePage() {
   const { lang } = useLang();
   const es = lang === 'es';
   const links = [
-    { href: '/about', number: '01', title: es ? 'Sobre mí' : 'About me', detail: es ? 'Mi interés por Discord, la tecnología y las comunidades digitales.' : 'My interest in Discord, technology and digital communities.' },
-    { href: '/stack', number: '02', title: es ? 'Áreas de interés' : 'Areas of interest', detail: es ? 'Bots, automatización, servidores y herramientas para comunidades.' : 'Bots, automation, servers and community tools.' },
-    { href: '/projects', number: '03', title: es ? 'Proyectos' : 'Projects', detail: es ? 'Trabajos personales que publicaré cuando estén listos.' : 'Personal work I will publish when it is ready.' },
-    { href: '/journey', number: '04', title: es ? 'Trayectoria' : 'Journey', detail: es ? 'Mi proceso de aprendizaje y los próximos pasos.' : 'My learning process and next steps.' },
+    { href: '/about', number: '01', title: es ? 'Sobre mí' : 'About me', detail: es ? 'Mi historia, motivaciones e interés por Discord y las comunidades digitales.' : 'My story, motivations and interest in Discord and digital communities.', icon: BookOpen },
+    { href: '/stack', number: '02', title: es ? 'Áreas de interés' : 'Areas of interest', detail: es ? 'Bots, configuración de servidores, moderación y experiencia de comunidad.' : 'Bots, server configuration, moderation and community experience.', icon: Bot },
+    { href: '/projects', number: '03', title: es ? 'Proyectos' : 'Projects', detail: es ? 'Un espacio reservado para trabajos personales cuando estén listos.' : 'A space reserved for personal work once it is ready.', icon: Compass },
+    { href: '/journey', number: '04', title: es ? 'Trayectoria' : 'Journey', detail: es ? 'Lo que estoy aprendiendo ahora y los pasos que quiero dar.' : 'What I am learning now and the steps I want to take.', icon: MessagesSquare },
   ];
-  return <>
-    <Hero />
-    <main id="main-content" className="relative z-10 px-4 pb-28">
-      <section id="home-sections" className="mx-auto max-w-6xl pt-12 md:pt-20">
-        <div className="mb-9 max-w-3xl"><p className="mono-label text-[10px] tracking-[0.24em] text-arcane-200">{es ? 'EXPLORAR INOCHI' : 'EXPLORE INOCHI'}</p><h2 className="mt-3 font-display text-3xl font-semibold text-white sm:text-4xl">{es ? 'Un espacio sobre Discord y creación digital' : 'A space about Discord and digital creation'}</h2><p className="mt-4 text-sm leading-7 text-slate-300/80">{es ? 'Aquí puedes conocer quién soy, qué temas me interesan y cómo voy avanzando. La idea es documentar el proceso con claridad, sin presentar como terminados proyectos que todavía están en desarrollo.' : 'Here you can learn who I am, what topics interest me and how I am progressing. The goal is to document the process clearly without presenting unfinished work as completed projects.'}</p></div>
-        <div className="grid gap-4 md:grid-cols-2">{links.map(item=><a key={item.href} href={item.href} className="group relative overflow-hidden rounded-[1.6rem] border border-white/10 bg-gradient-to-br from-white/[0.075] to-white/[0.018] p-6 transition duration-500 hover:-translate-y-1 hover:border-arcane-300/35 sm:p-8"><span className="absolute -right-8 -top-10 h-36 w-36 rounded-full bg-arcane-400/[0.08] blur-3xl transition group-hover:bg-arcane-300/[0.16]"/><div className="relative flex items-start justify-between gap-4"><div><span className="mono-label text-[10px] tracking-[0.2em] text-slate-500">{item.number} — INOCHI</span><h3 className="mt-5 font-display text-2xl font-semibold text-white">{item.title}</h3><p className="mt-3 max-w-md text-sm leading-7 text-slate-400">{item.detail}</p></div><span className="mt-1 text-2xl text-arcane-200 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">↗</span></div></a>)}</div>
-        <div className="mt-5 grid gap-4 sm:grid-cols-3">{[
-          {href:'/status',title:es?'Estado':'Status',detail:es?'Qué estoy aprendiendo':'What I am learning'},
-          {href:'/availability',title:es?'Disponibilidad':'Availability',detail:es?'Información por confirmar':'Details to be confirmed'},
-          {href:'/contact',title:es?'Contacto':'Contact',detail:es?'Canales y novedades':'Channels and updates'},
-        ].map(item=><a key={item.href} href={item.href} className="rounded-[1.4rem] border border-white/[0.08] bg-[#11131a]/55 p-5 transition hover:border-arcane-300/30"><span className="block text-sm font-medium text-slate-200">{item.title}</span><span className="mt-2 block text-xs text-slate-400">{item.detail}</span></a>)}</div>
-      </section>
-    </main>
-  </>;
+
+  return (
+    <>
+      <Hero />
+      <main id="main-content" className="relative z-10 px-4 pb-28">
+        <section id="home-sections" className="mx-auto max-w-6xl pt-12 md:pt-20">
+          <header className="mb-9 max-w-3xl">
+            <p className="mono-label text-[10px] tracking-[0.24em] text-arcane-200">{es ? 'EXPLORAR INOCHI' : 'EXPLORE INOCHI'}</p>
+            <h2 className="mt-3 font-display text-3xl font-semibold text-white sm:text-4xl">{es ? 'Discord, comunidades y creación digital' : 'Discord, communities and digital creation'}</h2>
+            <p className="mt-4 text-sm leading-7 text-slate-200">
+              {es
+                ? 'Este portafolio reúne mis intereses y mi proceso de aprendizaje. Aquí puedes conocerme, explorar los temas que estoy estudiando y seguir mis avances. Los proyectos aparecerán cuando tenga trabajos funcionales y documentados; no encontrarás ejemplos inventados ni cifras para aparentar experiencia.'
+                : 'This portfolio brings together my interests and learning process. You can get to know me, explore the topics I am studying and follow my progress. Projects will appear when I have functional, documented work; you will not find invented examples or numbers meant to imply experience.'}
+            </p>
+          </header>
+          <div className="grid gap-4 md:grid-cols-2">
+            {links.map(({ href, number, title, detail, icon: Icon }) => (
+              <a key={href} href={href} className="group relative overflow-hidden rounded-[1.7rem] border border-white/10 bg-gradient-to-br from-[#211d2d]/85 via-[#171620]/85 to-[#11131a]/90 p-6 transition duration-500 hover:-translate-y-1 hover:border-arcane-300/35 sm:p-8">
+                <span className="pointer-events-none absolute -right-8 -top-10 h-36 w-36 rounded-full bg-arcane-400/[0.08] blur-3xl transition group-hover:bg-arcane-300/[0.15]" />
+                <div className="relative flex items-start justify-between gap-4">
+                  <div>
+                    <span className="mono-label text-[10px] tracking-[0.2em] text-slate-400">{number} — INOCHI</span>
+                    <h3 className="mt-5 font-display text-2xl font-semibold text-white">{title}</h3>
+                    <p className="mt-3 max-w-md text-sm leading-7 text-slate-300">{detail}</p>
+                  </div>
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-arcane-300/20 bg-arcane-400/10 text-arcane-200">
+                    <Icon className="h-5 w-5" />
+                  </span>
+                </div>
+                <span className="relative mt-6 inline-flex items-center gap-2 text-xs font-medium text-arcane-200">
+                  {es ? 'Explorar sección' : 'Explore section'} <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </span>
+              </a>
+            ))}
+          </div>
+          <div className="mt-5 grid gap-4 sm:grid-cols-3">
+            {[
+              { href: '/status', title: es ? 'Estado actual' : 'Current status', detail: es ? 'Temas que estoy explorando' : 'Topics I am exploring' },
+              { href: '/availability', title: es ? 'Disponibilidad' : 'Availability', detail: es ? 'Información por confirmar' : 'Details to be confirmed' },
+              { href: '/contact', title: es ? 'Contacto' : 'Contact', detail: es ? 'GitHub y futuras vías de contacto' : 'GitHub and future contact channels' },
+            ].map(item => (
+              <a key={item.href} href={item.href} className="rounded-[1.45rem] border border-white/[0.09] bg-[#11131a]/75 p-5 transition hover:border-arcane-300/30 hover:bg-[#191722]/90">
+                <span className="block text-sm font-medium text-white">{item.title}</span>
+                <span className="mt-2 block text-xs leading-6 text-slate-300">{item.detail}</span>
+              </a>
+            ))}
+          </div>
+          <div className="mt-7 flex flex-col gap-3 rounded-[1.5rem] border border-white/[0.09] bg-white/[0.035] p-5 sm:flex-row sm:items-center sm:justify-between sm:px-7">
+            <div>
+              <p className="mono-label text-[10px] tracking-[0.2em] text-arcane-200">{es ? 'SEGUIR EL PROCESO' : 'FOLLOW THE PROCESS'}</p>
+              <p className="mt-2 text-sm leading-6 text-slate-200">{es ? 'Los avances y proyectos se publicarán aquí cuando estén preparados para compartirse.' : 'Progress and projects will be published here when they are ready to be shared.'}</p>
+            </div>
+            <a href="https://github.com/InochiNoYume" target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-3 text-sm font-medium text-white transition hover:border-arcane-300/40 hover:text-arcane-200">
+              <Github className="h-4 w-4" /> GitHub <ArrowUpRight className="h-4 w-4" />
+            </a>
+          </div>
+        </section>
+      </main>
+    </>
+  );
 }
