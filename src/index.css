@@ -190,8 +190,11 @@
 }
 
 @media (max-width: 640px) {
-  .glass-panel { border-radius: .9rem; backdrop-filter: blur(8px); }
-  .hero-console { backdrop-filter: blur(8px); }
+  .glass-panel { border-radius: .9rem; backdrop-filter: blur(4px); }
+  .hero-console { backdrop-filter: blur(4px); }
+  .status-concept, .hours-card { content-visibility: auto; contain-intrinsic-size: auto 230px; }
+  .avatar-halo { animation: none; }
+  .text-shimmer { animation: none; background-position: 50% center; }
   body::after { opacity: .045; }
   .avatar-halo { filter: blur(14px); }
 }
