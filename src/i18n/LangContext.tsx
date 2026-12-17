@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import { translations, type Lang, type Translations } from './translations';
 
 interface LangContextValue {
@@ -30,6 +30,10 @@ export function LangProvider({ children }: { children: ReactNode }) {
     saveLanguage(nextLanguage);
   };
   const t = translations[lang] as Translations;
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
 
   return (
     <LangContext.Provider value={{ lang, t, setLang }}>
