@@ -93,7 +93,7 @@ export const translations = {
         },
       },
       currentLabel: 'En progreso',
-      current: 'Explorar estilos, materiales, combinaciones y técnicas para transformar ideas en propuestas visuales.',
+      current: 'Explorar comandos de bots, organización de servidores y herramientas para comunidades de Discord mediante pruebas personales.',
       nextLabel: 'Siguiente paso',
       next: 'Construir y mejorar proyectos personales de Discord, documentar lo aprendido y publicar trabajos cuando estén listos para mostrarse.',
       badge: 'Ideas en preparación',
@@ -227,28 +227,28 @@ export const translations = {
       subtitle: 'Discord areas I want to develop',
       note: 'These labels describe my current learning focus; they are not certifications or formal skill ratings.',
       nodejs: {
-        name: 'Node.js',
+        name: 'Server organization',
         desc: 'Exploring server structure and configuration, from channels and categories to roles, permissions and member experience.',
         level: 'Main focus',
       },
       python: {
-        name: 'Python',
+        name: 'Discord bot development',
         desc: 'Learning how Discord bots work, including commands, events, responses and features that support a community.',
         level: 'Secondary use',
       },
       areas: {
         title: 'Initial areas',
         commands: {
-          name: 'Colour, form & materials',
-          desc: 'Exploring palettes, contrast, textures and visual elements to communicate an idea.',
+          name: 'Commands & automation',
+          desc: 'Exploring commands, automations and tools that respond to a community’s specific needs.',
         },
         moderation: {
           name: 'Server organization',
           desc: 'Exploring how channels, categories, roles and permissions work together in a server.',
         },
         structure: {
-          name: 'Creative process',
-          desc: 'Studying references and turning inspiration into original concepts, while explaining the decisions behind each idea.',
+          name: 'Community experience',
+          desc: 'Exploring welcome messages, role assignment and clear information for new members.',
         },
         welcome: {
           name: 'Learning by doing',
