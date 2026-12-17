@@ -231,3 +231,187 @@
     color: #8E9AAB;
   }
 }
+
+
+/* INOCHI art direction: soft celestial forms, editorial rhythm and anime-inspired light. */
+@layer components {
+  .section-heading {
+    position: relative;
+    isolation: isolate;
+    padding-left: clamp(.25rem, 2vw, 1rem);
+  }
+
+  .section-heading::after {
+    position: absolute;
+    z-index: -1;
+    top: -2.4rem;
+    left: -1.2rem;
+    width: 7rem;
+    height: 7rem;
+    content: '';
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(167,139,250,.16), rgba(167,139,250,0) 70%);
+    pointer-events: none;
+  }
+
+  .section-heading h2 {
+    background: linear-gradient(112deg, #fff 8%, #e7defd 48%, #bda5f4 92%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .section-heading > div:first-child span:first-child {
+    display: inline-grid;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    border: 1px solid rgba(190,165,248,.24);
+    border-radius: 50%;
+    background: linear-gradient(145deg, rgba(167,139,250,.18), rgba(167,139,250,.025));
+  }
+
+  .glass-panel {
+    border-radius: 2rem 1.35rem 2.25rem 1.35rem;
+    border-color: rgba(202,181,255,.16);
+    background:
+      radial-gradient(ellipse at 8% 0%, rgba(167,139,250,.13), transparent 38%),
+      radial-gradient(ellipse at 100% 100%, rgba(107,78,170,.10), transparent 42%),
+      linear-gradient(145deg, rgba(32,29,47,.86), rgba(16,17,25,.88));
+    box-shadow: 0 26px 80px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.055);
+  }
+
+  .glass-panel::before {
+    left: 2rem;
+    width: 5rem;
+    height: 2px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #d6c2ff, rgba(167,139,250,.05));
+  }
+
+  .hero-console {
+    overflow: hidden;
+    border-radius: 2.8rem 1.5rem 2.8rem 1.5rem;
+    border-color: rgba(205,185,255,.25);
+    background:
+      radial-gradient(ellipse at 50% 8%, rgba(166,128,255,.20), transparent 52%),
+      linear-gradient(155deg, rgba(39,32,59,.9), rgba(15,16,24,.92));
+  }
+
+  .hero-console::before {
+    position: absolute;
+    inset: 0;
+    content: '';
+    border-radius: inherit;
+    background: linear-gradient(125deg, rgba(255,255,255,.075), transparent 30%, transparent 72%, rgba(195,166,255,.06));
+    pointer-events: none;
+  }
+
+  .status-panel, .hours-panel {
+    border-radius: 2.25rem 1.35rem 2.25rem 1.35rem;
+  }
+
+  .status-concept, .hours-card {
+    overflow: hidden;
+    border-radius: 1.65rem .95rem 1.65rem .95rem;
+    border-color: rgba(198,177,255,.15);
+    background:
+      radial-gradient(ellipse at 0% 0%, rgba(167,139,250,.105), transparent 65%),
+      rgba(14,15,23,.58);
+  }
+
+  .status-concept::after, .hours-card::after {
+    position: absolute;
+    top: -2.5rem;
+    right: -2.5rem;
+    width: 6rem;
+    height: 6rem;
+    content: '';
+    border: 1px solid rgba(190,165,248,.10);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .hours-card {
+    border-radius: 1.9rem 1.1rem 1.9rem 1.1rem;
+    background:
+      radial-gradient(ellipse at 100% 0%, rgba(167,139,250,.14), transparent 60%),
+      linear-gradient(145deg, rgba(36,30,53,.78), rgba(15,16,24,.8));
+  }
+
+  #about .glass-panel,
+  #contact .glass-panel {
+    border-radius: 2.4rem 1.4rem 2.4rem 1.4rem;
+  }
+
+  #stack .glass-panel {
+    border-radius: 1.8rem 1.05rem 1.8rem 1.05rem;
+    background:
+      radial-gradient(ellipse at 0% 0%, rgba(167,139,250,.12), transparent 58%),
+      linear-gradient(145deg, rgba(35,31,50,.86), rgba(16,17,25,.9));
+  }
+
+  #stack .glass-panel:hover,
+  .status-concept:hover,
+  .hours-card:hover {
+    border-color: rgba(205,181,255,.38);
+    box-shadow: 0 20px 48px rgba(0,0,0,.24), 0 0 34px rgba(139,92,246,.08);
+  }
+
+  .eyebrow {
+    border-radius: 999px;
+    background: linear-gradient(100deg, rgba(167,139,250,.16), rgba(167,139,250,.035));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.055);
+  }
+
+  .mono-label {
+    letter-spacing: .13em;
+  }
+
+  .avatar-halo {
+    background: conic-gradient(from 210deg, transparent 0 12%, rgba(189,155,255,.62) 26%, rgba(255,197,235,.28) 34%, transparent 48% 68%, rgba(216,212,229,.3) 82%, transparent);
+  }
+
+  .text-shimmer {
+    background-image: linear-gradient(105deg, #f2edff 4%, #fff 28%, #c8a8ff 48%, #f5c8e8 62%, #d8d4e5 84%);
+  }
+}
+
+@media (max-width: 640px) {
+  .glass-panel,
+  .status-panel,
+  .hours-panel,
+  #about .glass-panel,
+  #contact .glass-panel {
+    border-radius: 1.65rem 1.05rem 1.8rem 1.05rem;
+  }
+  .hero-console {
+    border-radius: 2rem 1.2rem 2rem 1.2rem;
+  }
+  .status-concept,
+  .hours-card,
+  #stack .glass-panel {
+    border-radius: 1.35rem .85rem 1.35rem .85rem;
+  }
+  .section-heading::after {
+    top: -1.5rem;
+    left: -.8rem;
+    width: 5rem;
+    height: 5rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-console {
+    animation: console-arrive .9s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .status-concept:hover,
+  .hours-card:hover {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes console-arrive {
+  from { opacity: 0; transform: translateY(14px) scale(.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
