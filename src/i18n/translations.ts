@@ -163,7 +163,10 @@ export const translations = {
     common: {
       langLabel: 'Cambiar idioma',
       closeMenu: 'Cerrar menú',
+      openNavigation: 'Abrir menú de navegación',
+      closeNavigation: 'Cerrar menú de navegación',
       primaryNav: 'Navegación principal',
+      sectionLabels: { identity: 'IDENTIDAD', disciplines: 'DISCIPLINAS', progress: 'EN PROGRESO', connection: 'CONTACTO' },
       page404: 'Página no encontrada',
       goHome: 'Ir al inicio',
     },
@@ -330,7 +333,10 @@ export const translations = {
     common: {
       langLabel: 'Switch language',
       closeMenu: 'Close menu',
+      openNavigation: 'Open navigation menu',
+      closeNavigation: 'Close navigation menu',
       primaryNav: 'Primary navigation',
+      sectionLabels: { identity: 'IDENTITY', disciplines: 'DISCIPLINES', progress: 'IN PROGRESS', connection: 'CONNECTION' },
       page404: 'Page not found',
       goHome: 'Go home',
     },
