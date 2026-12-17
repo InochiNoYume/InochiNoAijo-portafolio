@@ -1,4 +1,4 @@
-import { ArrowUp, Scale, ShieldCheck } from 'lucide-react';
+import { Scale, ShieldCheck } from 'lucide-react';
 import { useLang } from '@/i18n/LangContext';
 
 export default function Footer({ onOpenLegal }: { onOpenLegal: (page: 'terms' | 'privacy') => void }) {
@@ -34,13 +34,6 @@ export default function Footer({ onOpenLegal }: { onOpenLegal: (page: 'terms' | 
                 <ShieldCheck className="h-3.5 w-3.5 text-arcane-400" />
                 {t.footer.privacy}
               </button>
-              <a
-                href="#home"
-                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-medium text-slate-300 transition-all duration-300 hover:border-arcane-400/50 hover:text-white"
-              >
-                <ArrowUp className="h-3.5 w-3.5 text-arcane-400" />
-                {t.footer.backToTop}
-              </a>
             </div>
           </div>
 

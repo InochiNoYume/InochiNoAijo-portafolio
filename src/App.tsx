@@ -2,6 +2,7 @@ import { Component, lazy, Suspense, useEffect, useState, type ComponentType, typ
 import { LangProvider, useLang } from '@/i18n/LangContext';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import BackToTop from '@/components/BackToTop';
 import VideoBackground from '@/components/VideoBackground';
 import ErrorPage from '@/pages/ErrorPage';
 
@@ -93,6 +94,7 @@ function Site() {
         setPath(destination);
         window.scrollTo({ top: 0, behavior: 'instant' });
       }} />
+      <BackToTop />
     </div>
   </>;
 }
