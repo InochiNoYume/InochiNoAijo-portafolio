@@ -11,63 +11,63 @@ export const translations = {
     },
     hero: {
       greeting: 'Hola, soy',
-      tagline: 'Dando mis primeros pasos en el mundo de los bots de Discord y las comunidades en línea. Construyendo poco a poco, aprendiendo cada día.',
-      ctaProjects: 'Ver mi enfoque',
+      tagline: 'Exploro el desarrollo de bots de Discord y herramientas para comunidades en línea. Aquí reúno mis avances y experimentos.',
+      ctaProjects: 'Explorar mi enfoque',
       ctaContact: 'Contacto próximamente',
-      available: 'Aprendiendo y construyendo',
-      scroll: 'Desliza para descubrir',
-      statusLine: 'CONSTRUYENDO / APRENDIENDO CADA DÍA',
+      available: 'En formación',
+      scroll: 'Desliza para explorar',
+      statusLine: 'PROCESO PERSONAL / EN DESARROLLO',
     },
     about: {
       title: 'Sobre mí',
       subtitle: 'Quién está detrás del teclado',
-      p1: 'Soy InochiNoAijo, desarrollador principiante de bots de Discord con Node.js como lenguaje principal y un poco de Python. Me atrae la idea de dar vida a servidores mediante automatización, moderación y buena estructura.',
-      p2: 'Además del código, me interesa la configuración y organización de comunidades de Discord: roles, canales y una estructura clara. Todavía estoy empezando y no tengo proyectos públicos que mostrar, pero sigo aprendiendo y practicando.',
-      p3: 'Este espacio documenta mis avances reales: ideas, conceptos y los primeros pasos de lo que vendrá.',
+      p1: 'Soy InochiNoAijo y estoy aprendiendo a desarrollar bots para Discord. Mi foco principal es JavaScript con Node.js, y también estoy explorando Python. Me interesa crear herramientas que ayuden a organizar y gestionar comunidades.',
+      p2: 'También me interesa la organización de servidores: diseñar categorías y canales, configurar roles y definir permisos de forma clara.',
+      p3: 'Quiero que este portafolio muestre mi proceso con honestidad: lo que estoy explorando, lo que consigo construir y lo que todavía necesito mejorar.',
       highlights: {
-        learning: 'En aprendizaje constante',
-        focus: 'Node.js y Python',
+        learning: 'En formación',
+        focus: 'JavaScript y Python',
         community: 'Gestión de comunidades',
         honest: 'Transparencia total',
       },
     },
     stack: {
       title: 'Stack y enfoque',
-      subtitle: 'Tecnologías y áreas en las que me estoy formando',
+      subtitle: 'Tecnologías y áreas que estoy explorando',
       nodejs: {
         name: 'Node.js',
-        desc: 'Lenguaje principal para mis bots de Discord. Comandos, eventos y lógica de automatización.',
+        desc: 'Entorno de ejecución que utilizo para desarrollar bots de Discord con JavaScript, trabajar con eventos y explorar la automatización.',
         level: 'Enfoque principal',
       },
       python: {
         name: 'Python',
-        desc: 'Uso secundario para scripts, utilidades y experimentos rápidos.',
+        desc: 'Lenguaje que estoy explorando para crear scripts, pequeñas utilidades y experimentos.',
         level: 'Uso secundario',
       },
       areas: {
         title: 'Áreas iniciales',
         commands: {
           name: 'Comandos y automatización',
-          desc: 'Diseño de comandos con prefijo y slash, respuestas automáticas y flujos repetitivos.',
+          desc: 'Exploración de comandos de prefijo y slash, respuestas automáticas y tareas repetitivas.',
         },
         moderation: {
           name: 'Moderación',
-          desc: 'Herramientas para mantener el orden: filtros, registros y sanciones claras.',
+          desc: 'Ideas para gestionar filtros, registros de actividad y medidas de moderación.',
         },
         structure: {
           name: 'Estructura de servidores',
-          desc: 'Organización de canales, categorías y permisos desde cero.',
+          desc: 'Planificación de canales, categorías y permisos para que cada servidor tenga una estructura clara.',
         },
         welcome: {
           name: 'Bienvenida y roles',
-          desc: 'Mensajes de bienvenida, auto-roles y primeras impresiones que se sientan bien.',
+          desc: 'Diseño de mensajes de bienvenida y asignación automática de roles para orientar a los nuevos miembros.',
         },
       },
     },
     status: {
-      title: 'Estado / Próximamente',
-      subtitle: 'Transparencia sobre dónde estoy',
-      intro: 'Prefiero ser honesto: todavía no tengo bots terminados ni comunidades públicas que mostrar. Esto es lo que estoy preparando.',
+      title: 'En desarrollo',
+      subtitle: 'Ideas y próximos objetivos',
+      intro: 'Todavía no tengo bots terminados ni comunidades públicas que mostrar. Estas son ideas que me gustaría explorar a medida que avance.',
       concepts: {
         c1: {
           name: 'Bot de moderación integral',
@@ -90,12 +90,12 @@ export const translations = {
       current: 'Aprendiendo las bases de discord.js y estructurando mi primer proyecto.',
       nextLabel: 'Siguiente paso',
       next: 'Publicar mi primer bot funcional en GitHub.',
-      badge: 'Sección en construcción',
+      badge: 'Ideas en preparación',
     },
     contact: {
       title: 'Contacto',
       subtitle: 'Un espacio que abriré más adelante',
-      intro: 'Estoy preparando esta sección para compartir las formas de contacto cuando estén listas.',
+      intro: 'Esta sección se habilitará cuando tenga definidos los canales de contacto.',
       pendingNote: 'Próximamente'
     },
     footer: {
@@ -103,11 +103,11 @@ export const translations = {
       terms: 'Términos y Servicios',
       privacy: 'Política de Privacidad',
       copyright: 'Copyright',
-      madeWith: 'Hecho con dedicación y Node.js',
+      madeWith: 'Hecho con dedicación.',
       backToTop: 'Volver arriba',
     },
     terms: {
-      title: 'Términos y Servicios',
+      title: 'Términos de uso',
       back: 'Volver al inicio',
       updated: 'Última actualización: diciembre 2026',
       s1: {
@@ -128,7 +128,7 @@ export const translations = {
       },
       s5: {
         title: '5. Propiedad de terceros',
-        body: 'Discord, Node.js, Python y otros nombres mencionados son marcas de sus respectivos propietarios. Este sitio no está afiliado a Discord Inc. Puella Magi Madoka Magica y Homura Akemi son propiedad de sus creadores y estudios correspondientes; este sitio es un trabajo de fans sin ánimo de lucro.',
+        body: 'Discord, Node.js, Python y otros nombres mencionados son marcas de sus respectivos propietarios. Este sitio no está afiliado a Discord Inc. Puella Magi Madoka Magica y Homura Akemi pertenecen a sus respectivos titulares de derechos. Las referencias a estas obras se incluyen con fines de identificación y afinidad como fan.',
       },
       s6: {
         title: '6. Limitación de responsabilidad',
@@ -140,7 +140,7 @@ export const translations = {
       },
     },
     privacy: {
-      title: 'Política de Privacidad',
+      title: 'Política de privacidad',
       back: 'Volver al inicio',
       updated: 'Última actualización: diciembre 2026',
       s1: {
@@ -149,7 +149,7 @@ export const translations = {
       },
       s2: {
         title: '2. Enlaces externos',
-        body: 'Cuando se habiliten enlaces externos, las plataformas de destino aplicarán sus propias políticas de privacidad. Por ahora, el sitio no ofrece canales de contacto externos desde esta sección.',
+        body: 'Este sitio incluye un enlace externo a GitHub. Si accedes a ese servicio, se aplicará su propia política de privacidad. La sección de contacto todavía no ofrece canales adicionales.',
       },
       s3: {
         title: '3. Contacto',
@@ -181,63 +181,63 @@ export const translations = {
     },
     hero: {
       greeting: "Hi, I'm",
-      tagline: 'Taking my first steps into Discord bots and online communities. Building bit by bit, learning every day.',
-      ctaProjects: 'See my focus',
+      tagline: 'I explore Discord bot development and tools for online communities. This is where I collect my progress and experiments.',
+      ctaProjects: 'Explore my focus',
       ctaContact: 'Contact — coming soon',
-      available: 'Learning & building',
-      scroll: 'Scroll to discover',
-      statusLine: 'BUILDING / LEARNING DAILY',
+      available: 'Learning in progress',
+      scroll: 'Scroll to explore',
+      statusLine: 'PERSONAL PROCESS / IN PROGRESS',
     },
     about: {
       title: 'About me',
       subtitle: 'Who is behind the keyboard',
-      p1: "I'm InochiNoAijo, a beginner Discord bot developer with Node.js as my main language and a bit of Python. I'm drawn to bringing servers to life through automation, moderation and good structure.",
-      p2: "Beyond code, I'm interested in setting up and organizing Discord communities: roles, channels and clear server structures. I'm still at an early stage and don't have public projects to show yet, but I'm continuing to learn and practise.",
-      p3: 'This space documents my real progress: ideas, concepts and the first steps of what is to come.',
+      p1: "I'm InochiNoAijo, and I'm learning to develop bots for Discord. My main focus is JavaScript with Node.js, and I'm also exploring Python. I'm interested in building tools that help organize and manage online communities.",
+      p2: "I'm also interested in server organization: planning categories and channels, configuring roles and setting clear permissions.",
+      p3: 'I want this portfolio to show my process honestly: what I'm exploring, what I manage to build and what I still need to improve.',
       highlights: {
-        learning: 'Constantly learning',
-        focus: 'Node.js and Python',
+        learning: 'Learning in progress',
+        focus: 'JavaScript and Python',
         community: 'Community management',
         honest: 'Full transparency',
       },
     },
     stack: {
       title: 'Stack & focus',
-      subtitle: 'Technologies and areas I am training in',
+      subtitle: 'Technologies and areas I am exploring',
       nodejs: {
         name: 'Node.js',
-        desc: 'Main language for my Discord bots. Commands, events and automation logic.',
+        desc: 'The runtime I use to build Discord bots with JavaScript, work with events and explore automation.',
         level: 'Main focus',
       },
       python: {
         name: 'Python',
-        desc: 'Secondary use for scripts, utilities and quick experiments.',
+        desc: 'A programming language I am exploring for scripts, small utilities and experiments.',
         level: 'Secondary use',
       },
       areas: {
         title: 'Initial areas',
         commands: {
           name: 'Commands & automation',
-          desc: 'Design of prefix and slash commands, auto-replies and repetitive workflows.',
+          desc: 'Exploring prefix and slash commands, automatic replies and repetitive tasks.',
         },
         moderation: {
           name: 'Moderation',
-          desc: 'Tools to keep order: filters, logs and clear sanctions.',
+          desc: 'Ideas for managing filters, activity logs and moderation actions.',
         },
         structure: {
           name: 'Server structure',
-          desc: 'Organization of channels, categories and permissions from scratch.',
+          desc: 'Planning channels, categories and permissions to give each server a clear structure.',
         },
         welcome: {
           name: 'Welcome & roles',
-          desc: 'Welcome messages, auto-roles and first impressions that feel right.',
+          desc: 'Designing welcome messages and automatic role assignment to guide new members.',
         },
       },
     },
     status: {
-      title: 'Status / Coming soon',
-      subtitle: 'Transparency about where I am',
-      intro: "I'd rather be honest: I don't have finished bots or public communities to show yet. This is what I'm preparing.",
+      title: 'In development',
+      subtitle: 'Ideas and next goals',
+      intro: "I don't have finished bots or public communities to show yet. These are ideas I'd like to explore as I make progress.",
       concepts: {
         c1: {
           name: 'All-in-one moderation bot',
@@ -260,12 +260,12 @@ export const translations = {
       current: 'Learning the basics of discord.js and structuring my first project.',
       nextLabel: 'Next step',
       next: 'Publishing my first functional bot on GitHub.',
-      badge: 'Section under construction',
+      badge: 'Ideas in progress',
     },
     contact: {
       title: 'Contact',
       subtitle: 'A space that will open later',
-      intro: "I'm preparing this section and will add contact details when they're ready.",
+      intro: "This section will be enabled when I've decided which contact channels to share.",
       pendingNote: 'Coming soon'
     },
     footer: {
@@ -273,11 +273,11 @@ export const translations = {
       terms: 'Terms of Service',
       privacy: 'Privacy Policy',
       copyright: 'Copyright',
-      madeWith: 'Made with dedication and Node.js',
+      madeWith: 'Made with care.',
       backToTop: 'Back to top',
     },
     terms: {
-      title: 'Terms of Service',
+      title: 'Terms of Use',
       back: 'Back to home',
       updated: 'Last updated: December 2026',
       s1: {
@@ -298,7 +298,7 @@ export const translations = {
       },
       s5: {
         title: '5. Third-party property',
-        body: 'Discord, Node.js, Python and other names mentioned are trademarks of their respective owners. This site is not affiliated with Discord Inc. Puella Magi Madoka Magica and Homura Akemi are the property of their creators and studios; this site is a non-profit fan work.',
+        body: 'Discord, Node.js, Python and other names mentioned are trademarks of their respective owners. This site is not affiliated with Discord Inc. Puella Magi Madoka Magica and Homura Akemi belong to their respective rights holders. References to these works are included for identification and fan-interest purposes.',
       },
       s6: {
         title: '6. Limitation of liability',
@@ -319,7 +319,7 @@ export const translations = {
       },
       s2: {
         title: '2. External links',
-        body: 'When external links are enabled, the destination platforms will apply their own privacy policies. For now, this section does not offer external contact channels.',
+        body: 'This site includes an external link to GitHub. If you visit that service, its own privacy policy will apply. The contact section does not yet offer additional channels.',
       },
       s3: {
         title: '3. Contact',
