@@ -20,15 +20,30 @@ export default function VideoBackground() {
     const video = videoRef.current;
     if (!video) return;
 
-    if (!motionAllowed || videoFailed) {
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+    const dataSaver = Boolean(connection?.saveData || connection?.effectiveType === 'slow-2g' || connection?.effectiveType === '2g');
+
+    if (!motionAllowed || videoFailed || dataSaver) {
       video.pause();
       if (!motionAllowed) video.currentTime = 0;
       return;
     }
 
+    const mobile = window.matchMedia('(max-width: 640px)').matches;
+    // A slightly quicker playback keeps the ambient loop lively without feeling frantic.
+    video.playbackRate = mobile ? 1.22 : 1.12;
+
+    const syncVisibility = () => {
+      if (document.hidden) video.pause();
+      else if (motionAllowed && !videoFailed) video.play().catch(() => undefined);
+    };
+    document.addEventListener('visibilitychange', syncVisibility);
+
     video.play().catch(() => {
       // If autoplay is blocked, keep the still poster and CSS atmosphere.
     });
+
+    return () => document.removeEventListener('visibilitychange', syncVisibility);
   }, [motionAllowed, videoFailed]);
 
   return (
@@ -46,6 +61,7 @@ export default function VideoBackground() {
         autoPlay
         loop
         muted
+        playsInline
         playsInline
         preload="metadata"
         disablePictureInPicture
