@@ -32,7 +32,7 @@ function Site() {
     <>
       <VideoBackground />
       <Navbar />
-      <main>
+      <main id="main-content">
         <Hero />
         <About />
         <Stack />
