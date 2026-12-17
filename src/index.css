@@ -177,10 +177,13 @@
 
 @media (max-width: 640px) {
   .glass-panel { border-radius: .9rem; }
-  body::after { opacity: .08; }
+  body::after { opacity: .06; }
+  .hero-console { backdrop-filter: blur(10px); }
+  .glass-panel { backdrop-filter: blur(10px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *, *::before, *::after {
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
