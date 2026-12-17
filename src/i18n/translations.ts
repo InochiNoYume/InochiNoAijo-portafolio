@@ -14,7 +14,7 @@ export const translations = {
       tagline: 'Dando mis primeros pasos en el mundo de los bots de Discord y las comunidades en línea. Construyendo poco a poco, aprendiendo cada día.',
       ctaProjects: 'Ver mi enfoque',
       ctaContact: 'Contactarme',
-      available: 'Disponible para colaborar',
+      available: 'Aprendiendo y construyendo',
       scroll: 'Desliza para descubrir',
       statusLine: 'CONSTRUYENDO / APRENDIENDO CADA DÍA',
     },
@@ -22,7 +22,7 @@ export const translations = {
       title: 'Sobre mí',
       subtitle: 'Quién está detrás del teclado',
       p1: 'Soy InochiNoAijo, desarrollador principiante de bots de Discord con Node.js como lenguaje principal y un poco de Python. Me atrae la idea de dar vida a servidores mediante automatización, moderación y buena estructura.',
-      p2: 'Además del código, me dedico a la configuración y gestión de comunidades de Discord: desde los roles y canales hasta las welcomes y la organización general. Todavía estoy empezando, sin proyectos públicos todavía, pero con muchas ganas de aprender y construir.',
+      p2: 'Además del código, me interesa la configuración y organización de comunidades de Discord: roles, canales y una estructura clara. Todavía estoy empezando y no tengo proyectos públicos que mostrar, pero sigo aprendiendo y practicando.',
       p3: 'Este espacio documenta mis avances reales: ideas, conceptos y los primeros pasos de lo que vendrá.',
       highlights: {
         learning: 'En aprendizaje constante',
@@ -94,24 +94,9 @@ export const translations = {
     },
     contact: {
       title: 'Contacto',
-      subtitle: 'Hablemos cuando quieras',
-      intro: 'Si tienes una comunidad que necesita ayuda, una idea para colaborar o simplemente quieres saludar, aquí puedes encontrarme.',
-      discord: {
-        name: 'Discord',
-        desc: 'Mi lugar natural. Búscame en el servidor.',
-        value: 'Pendiente de añadir',
-      },
-      github: {
-        name: 'GitHub',
-        desc: 'Aquí subiré mis primeros proyectos.',
-        value: 'Ver perfil',
-      },
-      whatsapp: {
-        name: 'WhatsApp',
-        desc: 'Contacto directo y rápido.',
-        value: 'Pendiente de añadir',
-      },
-      pendingNote: 'GitHub ya está disponible. Discord y WhatsApp se habilitarán cuando se añadan los enlaces correctos.',
+      subtitle: 'Un espacio que abriré más adelante',
+      intro: 'Estoy preparando esta sección para compartir las formas de contacto cuando estén listas.',
+      pendingNote: 'Próximamente'
     },
     footer: {
       rights: 'Todos los derechos reservados.',
@@ -160,15 +145,15 @@ export const translations = {
       updated: 'Última actualización: diciembre 2026',
       s1: {
         title: '1. Información que recopilo',
-        body: 'Este sitio es estático y no recopila datos personales por sí mismo. No utilizo cookies de seguimiento, formularios propios ni herramientas de análisis invasivas.',
+        body: 'Este sitio no incluye formularios ni herramientas propias de seguimiento o analítica. Guarda únicamente una cookie propia llamada inochi-language para recordar el idioma elegido (inglés o español). El proveedor de alojamiento puede procesar datos técnicos de las solicitudes para entregar y proteger el sitio.',
       },
       s2: {
         title: '2. Enlaces externos',
-        body: 'Si haces clic en enlaces a Discord, GitHub, WhatsApp u otros servicios externos, se aplican las políticas de privacidad de esas plataformas, no las de este sitio.',
+        body: 'Cuando se habiliten enlaces externos, las plataformas de destino aplicarán sus propias políticas de privacidad. Por ahora, el sitio no ofrece canales de contacto externos desde esta sección.',
       },
       s3: {
         title: '3. Contacto',
-        body: 'Si me escribes por Discord o WhatsApp, tu conversación queda sujeta a las políticas de esa plataforma. Nunca compartiré tu información personal con terceros.',
+        body: 'La sección de contacto todavía no está habilitada y este sitio no solicita información personal mediante formularios.',
       },
       s4: {
         title: '4. Cambios en esta política',
@@ -194,7 +179,7 @@ export const translations = {
       tagline: 'Taking my first steps into Discord bots and online communities. Building bit by bit, learning every day.',
       ctaProjects: 'See my focus',
       ctaContact: 'Contact me',
-      available: 'Available to collaborate',
+      available: 'Learning & building',
       scroll: 'Scroll to discover',
       statusLine: 'BUILDING / LEARNING DAILY',
     },
@@ -202,7 +187,7 @@ export const translations = {
       title: 'About me',
       subtitle: 'Who is behind the keyboard',
       p1: "I'm InochiNoAijo, a beginner Discord bot developer with Node.js as my main language and a bit of Python. I'm drawn to bringing servers to life through automation, moderation and good structure.",
-      p2: "Beyond code, I focus on Discord community setup and management: from roles and channels to welcomes and overall organization. I'm still just starting out, with no public projects yet, but eager to learn and build.",
+      p2: "Beyond code, I'm interested in setting up and organizing Discord communities: roles, channels and clear server structures. I'm still at an early stage and don't have public projects to show yet, but I'm continuing to learn and practise.",
       p3: 'This space documents my real progress: ideas, concepts and the first steps of what is to come.',
       highlights: {
         learning: 'Constantly learning',
@@ -274,24 +259,9 @@ export const translations = {
     },
     contact: {
       title: 'Contact',
-      subtitle: "Let's talk anytime",
-      intro: 'If you have a community that needs help, an idea to collaborate on, or just want to say hi, you can find me here.',
-      discord: {
-        name: 'Discord',
-        desc: 'My natural habitat. Find me on the server.',
-        value: 'To be added',
-      },
-      github: {
-        name: 'GitHub',
-        desc: 'This is where my first projects will live.',
-        value: 'View profile',
-      },
-      whatsapp: {
-        name: 'WhatsApp',
-        desc: 'Direct and quick contact.',
-        value: 'To be added',
-      },
-      pendingNote: 'GitHub is available now. Discord and WhatsApp will be enabled once their correct links are added.',
+      subtitle: 'A space that will open later',
+      intro: "I'm preparing this section and will add contact details when they're ready.",
+      pendingNote: 'Coming soon'
     },
     footer: {
       rights: 'All rights reserved.',
@@ -340,11 +310,11 @@ export const translations = {
       updated: 'Last updated: December 2026',
       s1: {
         title: '1. Information I collect',
-        body: 'This site is static and does not collect personal data by itself. I use no tracking cookies, own forms or invasive analytics tools.',
+        body: 'This site does not include forms or first-party tracking or analytics tools. It stores only a first-party cookie named inochi-language to remember the selected language (English or Spanish). The hosting provider may process technical request data to deliver and protect the site.',
       },
       s2: {
         title: '2. External links',
-        body: "If you click links to Discord, GitHub, WhatsApp or other external services, those platforms' privacy policies apply, not this site's.",
+        body: 'When external links are enabled, the destination platforms will apply their own privacy policies. For now, this section does not offer external contact channels.',
       },
       s3: {
         title: '3. Contact',
@@ -365,8 +335,4 @@ export const translations = {
 
 export type Translations = typeof translations.es;
 
-export const CONTACT_LINKS = {
-  github: 'https://github.com/InochiNoYume',
-  discord: '',
-  whatsapp: '',
-};
+export const CONTACT_LINKS = { github: 'https://github.com/InochiNoYume' };
