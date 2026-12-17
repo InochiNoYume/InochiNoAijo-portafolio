@@ -15,7 +15,7 @@ const ContactPage = lazy(() => import('@/pages/ContactPage'));
 const LegalRoutePage = lazy(() => import('@/pages/LegalRoutePage'));
 
 type RouteComponent = ComponentType;
-const routes: Record<string, RouteComponent> = {
+const normalizePath = (value: string) => value.length > 1 && value.endsWith('/') ? value.slice(0, -1) : value;\n\nconst routes: Record<string, RouteComponent> = {
  '/': HomePage, '/about': AboutPage, '/stack': StackPage, '/projects': ProjectsPage,
  '/journey': JourneyPage, '/status': StatusPage, '/availability': HoursPage,
  '/contact': ContactPage,
