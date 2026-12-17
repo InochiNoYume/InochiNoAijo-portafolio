@@ -52,7 +52,7 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto max-w-6xl px-4">
-        <nav
+        <nav aria-label={t.nav.home} 
           className={`flex items-center justify-between rounded-full px-4 py-2.5 transition-all duration-500 ${
             scrolled
               ? 'bg-night-900/80 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(10,6,18,0.6)]'
@@ -86,6 +86,9 @@ export default function Navbar() {
             <LanguageToggle compact />
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-navigation"
+              aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
               className="md:hidden rounded-full border border-white/10 bg-night-800/60 p-2.5 text-slate-300 backdrop-blur-md transition-colors hover:text-white"
               aria-label="Menu"
             >
@@ -95,7 +98,7 @@ export default function Navbar() {
         </nav>
 
         {mobileOpen && (
-          <div className="md:hidden mt-2 overflow-hidden rounded-3xl border border-white/10 bg-night-900/90 backdrop-blur-xl">
+          <div id="mobile-navigation" className="md:hidden mt-2 overflow-hidden rounded-3xl border border-white/10 bg-night-900/90 backdrop-blur-xl">
             {navItems.map(({ id, label, Icon }) => (
               <a
                 key={id}
