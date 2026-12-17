@@ -8,7 +8,7 @@ export default function Hours() {
   return (
     <section id="hours" className="relative px-4 py-20 md:py-24">
       <div className="mx-auto max-w-5xl">
-        <SectionHeading index="04" label={t.common.sectionLabels.connection} title={t.hours.title} subtitle={t.hours.subtitle} />
+        <SectionHeading index="04" label={t.common.sectionLabels.availability} title={t.hours.title} subtitle={t.hours.subtitle} />
         <div className="hours-panel glass-panel p-5 sm:p-7 md:p-9">
           <div className="mb-7 flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-5">
             <div className="flex items-center gap-3">
