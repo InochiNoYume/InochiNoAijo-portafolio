@@ -434,5 +434,5 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .inochi-ambient__video { display: none; }
-  .inochi-ambient__poster { opacity: .25; }
+  .inochi-ambient__video { display: none; }
 }
