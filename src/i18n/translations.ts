@@ -12,7 +12,9 @@ export const translations = {
     hero: {
       greeting: 'Hola, soy',
       tagline: 'Exploro el desarrollo de bots de Discord y herramientas para comunidades en línea. Aquí reúno mis avances y experimentos.',
-      ctaProjects: 'Explorar mi enfoque',
+      ctaProjects: 'Ver tecnologías',
+      profileLabel: 'PERFIL // 01',
+      profileStatus: 'EN DESARROLLO',
       ctaContact: 'Ver contacto',
       available: 'En formación',
       scroll: 'Desliza para explorar',
@@ -183,7 +185,9 @@ export const translations = {
     hero: {
       greeting: "Hi, I'm",
       tagline: 'I explore Discord bot development and tools for online communities. This is where I collect my progress and experiments.',
-      ctaProjects: 'Explore my focus',
+      ctaProjects: 'View technologies',
+      profileLabel: 'PROFILE // 01',
+      profileStatus: 'IN PROGRESS',
       ctaContact: 'View contact',
       available: 'Learning in progress',
       scroll: 'Scroll to explore',
