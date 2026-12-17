@@ -1,5 +1,5 @@
 import { SectionHeading } from '@/components/SectionHeading';
-import { Construction, Bot, Sparkles, FolderTree, Puzzle, Loader2, ArrowRight } from 'lucide-react';
+import { Construction, Bot, Sparkles, FolderTree, Puzzle, CircleDot, ArrowRight } from 'lucide-react';
 import { useLang } from '@/i18n/LangContext';
 
 export default function Status() {
@@ -23,7 +23,7 @@ export default function Status() {
         <SectionHeading index="03" label="IN PROGRESS" title={t.status.title} subtitle={t.status.subtitle} />
 
         <div className="glass-panel relative overflow-hidden p-8 md:p-10">
-          <div className="absolute right-6 top-6 flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1.5">
+          <div className="mb-6 flex w-fit items-center gap-2 border border-amber-400/30 bg-amber-400/10 px-3 py-1.5">
             <Construction className="h-3.5 w-3.5 text-amber-400" />
             <span className="text-[10px] font-medium uppercase tracking-wider text-amber-300">
               {t.status.badge}
@@ -56,9 +56,9 @@ export default function Status() {
                 className="flex items-start gap-4 rounded-2xl border border-white/10 bg-night-900/60 p-5"
               >
                 {active ? (
-                  <Loader2 className="mt-0.5 h-5 w-5 shrink-0 animate-spin text-arcane-400" />
+                  <CircleDot className="mt-0.5 h-5 w-5 shrink-0 text-arcane-400" aria-hidden="true" />
                 ) : (
-                  <ArrowRight className="mt-0.5 h-5 w-5 shrink-0 text-slate-500" />
+                  <ArrowRight className="mt-0.5 h-5 w-5 shrink-0 text-slate-500" aria-hidden="true" />
                 )}
                 <div>
                   <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-arcane-300">
