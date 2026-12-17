@@ -37,7 +37,7 @@ export const translations = {
       },
     },
     stack: {
-      title: 'Stack y enfoque',
+      title: 'Áreas de interés',
       subtitle: 'Áreas creativas que quiero explorar',
       note: 'Los niveles describen mi enfoque actual de aprendizaje; no son certificaciones ni una medida formal de dominio.',
       nodejs: {
@@ -46,7 +46,7 @@ export const translations = {
         level: 'Enfoque principal',
       },
       python: {
-        name: 'Python',
+        name: 'Diseño de uniformes',
         desc: 'Me interesa cómo una prenda puede comunicar una identidad y responder a las necesidades de quienes la utilizan.',
         level: 'Uso secundario',
       },
@@ -132,7 +132,7 @@ export const translations = {
       },
       s2: {
         title: '2. Naturaleza del sitio',
-        body: 'Este es un portafolio personal con fines informativos. Muestra información sobre mi perfil, habilidades en desarrollo y proyectos en los que estoy trabajando. No se ofrece ningún servicio comercial a través del sitio.',
+        body: 'Este es un portafolio personal con fines informativos. Presenta mis intereses, dirección creativa y trabajos propios a medida que estén disponibles. No se ofrecen servicios comerciales a través del sitio.',
       },
       s3: {
         title: '3. Propiedad intelectual',
@@ -144,7 +144,7 @@ export const translations = {
       },
       s5: {
         title: '5. Propiedad de terceros',
-        body: 'Discord, Node.js, Python y otros nombres mencionados son marcas de sus respectivos propietarios. Este sitio no está afiliado a Discord Inc. Puella Magi Madoka Magica y Homura Akemi pertenecen a sus respectivos titulares de derechos. Las referencias a estas obras se incluyen con fines de identificación y afinidad como fan.',
+        body: 'Discord, Diseño de prendas, Python y otros nombres mencionados son marcas de sus respectivos propietarios. Este sitio no está afiliado a Discord Inc. Puella Magi Madoka Magica y Homura Akemi pertenecen a sus respectivos titulares de derechos. Las referencias a estas obras se incluyen con fines de identificación y afinidad como fan.',
       },
       s6: {
         title: '6. Limitación de responsabilidad',
@@ -223,63 +223,63 @@ export const translations = {
       },
     },
     stack: {
-      title: 'Stack & focus',
+      title: 'Areas of interest',
       subtitle: 'Creative areas I want to explore',
       note: 'These labels describe my current learning focus; they are not certifications or formal skill ratings.',
       nodejs: {
         name: 'Node.js',
-        desc: 'The runtime I use to build Discord bots with JavaScript, work with events and explore automation.',
+        desc: 'Exploring garment shapes, combinations, details and the relationship between appearance, identity and everyday use.',
         level: 'Main focus',
       },
       python: {
         name: 'Python',
-        desc: 'A programming language I am exploring for scripts, small utilities and experiments.',
+        desc: 'I am interested in how a garment can express an identity and respond to the needs of the people who wear it.',
         level: 'Secondary use',
       },
       areas: {
         title: 'Initial areas',
         commands: {
-          name: 'Commands & automation',
-          desc: 'Exploring prefix and slash commands, automatic replies and repetitive tasks.',
+          name: 'Colour, form & materials',
+          desc: 'Exploring palettes, contrast, textures and visual elements to communicate an idea.',
         },
         moderation: {
-          name: 'Moderation',
-          desc: 'Ideas for managing filters, activity logs and moderation actions.',
+          name: 'Space decoration',
+          desc: 'Looking at how layout, objects and materials can transform a space.',
         },
         structure: {
-          name: 'Server structure',
-          desc: 'Planning channels, categories and permissions to give each server a clear structure.',
+          name: 'Creative process',
+          desc: 'Studying references and turning inspiration into original concepts, while explaining the decisions behind each idea.',
         },
         welcome: {
-          name: 'Welcome & roles',
-          desc: 'Designing welcome messages and automatic role assignment to guide new members.',
+          name: 'Learning by doing',
+          desc: 'Building experience step by step and documenting what I learn honestly.',
         },
       },
     },
     status: {
       title: 'In development',
       subtitle: 'Ideas and next goals',
-      intro: "I don't have finished bots or public communities to show yet. These are ideas I'd like to explore as I make progress.",
+      intro: "I am defining my creative focus and preparing a foundation for future work. These are areas I am exploring, not finished projects or professional experience.",
       concepts: {
         c1: {
-          name: 'All-in-one moderation bot',
-          desc: 'Bot concept with logs, filters and a warning system for growing communities.',
+          name: 'Garment exploration',
+          desc: 'Researching styles, silhouettes and details that can inspire clothing concepts.',
         },
         c2: {
-          name: 'Welcome automation',
-          desc: 'Custom messages, auto role assignment and interactive guides for new members.',
+          name: 'Visual identity',
+          desc: 'Testing colour combinations, textures and references to develop a personal visual identity.',
         },
         c3: {
-          name: 'Structure templates',
-          desc: 'Ready-to-adapt base server setups: channels, roles and well-thought permissions.',
+          name: 'Ideas for spaces',
+          desc: 'Looking at how objects, layout and materials influence a space.',
         },
         c4: {
-          name: 'Community utilities',
-          desc: 'Small tools for polls, giveaways and event management inside the server.',
+          name: 'Portfolio in progress',
+          desc: 'Preparing and documenting original work before adding it to the projects section.',
         },
       },
       currentLabel: 'In progress',
-      current: 'Learning the basics of discord.js and structuring my first project.',
+      current: 'Exploring styles, materials, combinations and techniques to turn ideas into visual concepts.',
       nextLabel: 'Next step',
       next: 'Building original work, documenting processes and preparing for opportunities in design and decoration.',
       badge: 'Ideas in progress',
@@ -288,10 +288,10 @@ export const translations = {
       title: 'Availability',
       subtitle: 'Availability may vary depending on my responsibilities and activities.',
       weekdays: 'Monday to Friday',
-      weekdayTime: '10:00 AM – 7:00 PM',
+      weekdayTime: 'To be confirmed',
       weekend: 'Saturday and Sunday',
       weekendTime: 'To be confirmed',
-      timezone: 'All times are Chile continental time (America/Santiago).',
+      timezone: 'Availability will be confirmed when a contact channel is available.',
       note: 'Availability may vary on public holidays or due to special notices.',
     },
     contact: {
@@ -318,7 +318,7 @@ export const translations = {
       },
       s2: {
         title: '2. Nature of the site',
-        body: 'This is a personal portfolio for informational purposes. It shows information about my profile, development skills and projects I am working on. No commercial services are offered through the site.',
+        body: 'This is a personal portfolio for informational purposes. It presents my interests, creative direction and original work as it becomes available. No commercial services are offered through the site.',
       },
       s3: {
         title: '3. Intellectual property',
