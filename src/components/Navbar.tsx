@@ -23,7 +23,7 @@ export default function Navbar() {
   window.addEventListener('scroll',onScroll,{passive:true});
   return ()=>window.removeEventListener('scroll',onScroll);
  },[]);
- const active=window.location.pathname.replace(/\\/$/,'') || '/';
+ const currentPath=window.location.pathname;\n const active=currentPath.length>1 && currentPath.endsWith('/') ? currentPath.slice(0,-1) : currentPath;
  const navItems=ITEMS.map(({href,icon:Icon,key})=>({href,Icon,label:t.nav[key as keyof typeof t.nav]}));
  return <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${scrolled?'py-2':'py-4'}`}>
   <div className="mx-auto max-w-6xl px-4">
