@@ -144,7 +144,7 @@ export const translations = {
       },
       s5: {
         title: '5. Propiedad de terceros',
-        body: 'Discord y los nombres de tecnologías o servicios mencionados son marcas de sus respectivos propietarios. Este sitio no está afiliado a Discord Inc. Puella Magi Madoka Magica y Homura Akemi pertenecen a sus respectivos titulares de derechos. Las referencias a estas obras se incluyen con fines de identificación y afinidad como fan.',
+        body: 'Discord y los nombres de tecnologías o servicios mencionados son marcas de sus respectivos propietarios. Este sitio no está afiliado a Discord Inc. Puella Magi Madoka Magica, Homura Akemi, sus personajes, música, animación y material audiovisual pertenecen a sus respectivos titulares de derechos. El clip de vídeo de Homura se conserva como referencia de fan y no implica propiedad, licencia, patrocinio ni afiliación. La mención de los titulares no sustituye una autorización de uso cuando esta sea necesaria.',
       },
       s6: {
         title: '6. Limitación de responsabilidad',
@@ -153,6 +153,10 @@ export const translations = {
       s7: {
         title: '7. Cambios en los términos',
         body: 'Puedo actualizar estos términos en cualquier momento. La fecha de la última revisión se indica arriba.',
+      },
+      s8: {
+        title: '8. Aviso específico sobre el vídeo y derechos de autor',
+        body: 'El clip de Homura Akemi que aparece en este portafolio forma parte de Puella Magi Madoka Magica y pertenece a sus titulares de derechos correspondientes. No reclamo la autoría ni propiedad del vídeo, la animación, los personajes o la música. Su presencia es una referencia de fan y no significa que exista autorización, patrocinio o afiliación. Si eres titular de derechos y deseas solicitar una revisión o retirada, puedes escribirme mediante los canales públicos de Contacto.',
       },
     },
     privacy: {
@@ -330,7 +334,7 @@ export const translations = {
       },
       s5: {
         title: '5. Third-party property',
-        body: 'Discord, Node.js, Python and other names mentioned are trademarks of their respective owners. This site is not affiliated with Discord Inc. Puella Magi Madoka Magica and Homura Akemi belong to their respective rights holders. References to these works are included for identification and fan-interest purposes.',
+        body: 'Discord and the names of technologies or services mentioned are trademarks of their respective owners. Puella Magi Madoka Magica, Homura Akemi, their characters, music, animation and audiovisual material belong to their respective rights holders. This site is not affiliated with or endorsed by them. The Homura video clip is retained as fan-reference content and does not imply ownership or a license. Naming the rights holders does not replace permission where permission is required.',
       },
       s6: {
         title: '6. Limitation of liability',
@@ -339,6 +343,10 @@ export const translations = {
       s7: {
         title: '7. Changes to these terms',
         body: 'I may update these terms at any time. The date of the last revision is shown above.',
+      },
+      s8: {
+        title: '8. Specific video and copyright notice',
+        body: 'The Homura Akemi clip shown in this portfolio is part of Puella Magi Madoka Magica and belongs to its respective rights holders. I do not claim authorship or ownership of the video, animation, characters or music. Its presence is a fan reference and does not mean that permission, sponsorship or affiliation exists. If you are a rights holder and would like to request a review or removal, you can contact me through the public Contact channels.',
       },
     },
     privacy: {
