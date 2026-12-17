@@ -1,81 +1,8 @@
-import { SectionHeading } from '@/components/SectionHeading';
-import { Construction, Bot, Sparkles, FolderTree, Puzzle, CircleDot, ArrowRight } from 'lucide-react';
+import { ArrowRight, CircleDot, DraftingCompass, Palette, Shirt, Sparkles } from 'lucide-react';
 import { useLang } from '@/i18n/LangContext';
-
-export default function Status() {
-  const { t } = useLang();
-
-  const concepts = [
-    { icon: Bot, ...t.status.concepts.c1 },
-    { icon: Sparkles, ...t.status.concepts.c2 },
-    { icon: FolderTree, ...t.status.concepts.c3 },
-    { icon: Puzzle, ...t.status.concepts.c4 },
-  ];
-
-  const steps = [
-    { label: t.status.currentLabel, text: t.status.current, active: true },
-    { label: t.status.nextLabel, text: t.status.next, active: false },
-  ];
-
-  return (
-    <section id="status" className="relative px-4 py-20 md:py-28">
-      <div className="mx-auto max-w-5xl">
-        <SectionHeading index="03" label={t.common.sectionLabels.progress} title={t.status.title} subtitle={t.status.subtitle} />
-
-        <div className="status-panel glass-panel relative p-5 sm:p-7 md:p-10">
-          <div className="flex flex-col gap-5 border-b border-white/10 pb-7 sm:flex-row sm:items-start sm:justify-between">
-            <div className="max-w-2xl">
-              <p className="text-base leading-8 text-slate-200/90 md:text-lg">{t.status.intro}</p>
-            </div>
-            <span className="inline-flex w-fit shrink-0 items-center gap-2 border border-amber-300/25 bg-amber-300/[0.07] px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-amber-200">
-              <Construction className="h-3.5 w-3.5" aria-hidden="true" />
-              {t.status.badge}
-            </span>
-          </div>
-
-          <div className="mt-7 grid gap-3 sm:grid-cols-2">
-            {concepts.map(({ icon: Icon, name, desc }, index) => (
-              <article
-                key={name}
-                className="status-concept group relative min-w-0 border border-white/[0.09] bg-[#11131a]/65 p-5 transition-all duration-500 hover:-translate-y-1 hover:border-arcane-300/30 hover:bg-arcane-500/[0.06] sm:p-6"
-              >
-                <div className="mb-5 flex items-center justify-between">
-                  <span className="font-mono text-[10px] tracking-[0.2em] text-slate-500">
-                    0{index + 1} / 04
-                  </span>
-                  <span className="flex h-10 w-10 items-center justify-center border border-arcane-300/20 bg-arcane-400/[0.09] text-arcane-200 transition-colors group-hover:border-arcane-300/40 group-hover:bg-arcane-400/[0.15]">
-                    <Icon className="h-[18px] w-[18px]" aria-hidden="true" />
-                  </span>
-                </div>
-                <h3 className="max-w-[24rem] text-lg font-semibold leading-snug text-white">{name}</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-400">{desc}</p>
-                <span className="pointer-events-none absolute bottom-0 left-5 h-px w-10 bg-gradient-to-r from-arcane-300/60 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-8 grid gap-3 md:grid-cols-2">
-            {steps.map(({ label, text, active }) => (
-              <div
-                key={label}
-                className="flex min-w-0 items-start gap-4 border border-white/[0.08] bg-white/[0.025] p-5 sm:p-6"
-              >
-                <span className={active
-                  ? 'mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center border border-arcane-300/25 bg-arcane-400/10 text-arcane-200'
-                  : 'mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center border border-white/10 bg-white/[0.04] text-slate-400'}>
-                  {active
-                    ? <CircleDot className="h-4 w-4" aria-hidden="true" />
-                    : <ArrowRight className="h-4 w-4" aria-hidden="true" />}
-                </span>
-                <div className="min-w-0">
-                  <span className="mono-label text-[10px] text-arcane-200">{label}</span>
-                  <p className="mt-2 text-sm leading-7 text-slate-300">{text}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
+export default function Status(){const {lang}=useLang();const es=lang==='es';const items=[
+{icon:Shirt,title:es?'Exploración de prendas':'Garment exploration',desc:es?'Investigar estilos, siluetas y detalles que puedan inspirar propuestas de ropa.':'Exploring styles, silhouettes and details that can inspire clothing concepts.'},
+{icon:Palette,title:es?'Lenguaje visual':'Visual language',desc:es?'Probar combinaciones de color, texturas y referencias para desarrollar una identidad visual propia.':'Testing colour combinations, textures and references to develop a personal visual identity.'},
+{icon:DraftingCompass,title:es?'Ideas para espacios':'Ideas for spaces',desc:es?'Observar cómo los objetos, la distribución y los materiales influyen en un ambiente.':'Looking at how objects, layout and materials influence a space.'},
+{icon:Sparkles,title:es?'Portafolio en construcción':'Portfolio in progress',desc:es?'Preparar y documentar trabajos propios antes de incorporarlos a la sección de proyectos.':'Preparing and documenting original work before adding it to the projects section.'}];
+return <section className="relative px-4 py-10 sm:py-16"><div className="mx-auto max-w-5xl"><header className="mb-10 max-w-3xl"><p className="mono-label text-[10px] tracking-[0.24em] text-arcane-200">{es?'05 / EN PROCESO':'05 / IN PROGRESS'}</p><h2 className="mt-4 font-display text-3xl font-semibold text-white sm:text-4xl">{es?'En qué estoy trabajando':'What I am working on'}</h2><p className="mt-4 text-base leading-8 text-slate-300/85">{es?'Actualmente estoy definiendo mi enfoque creativo y desarrollando una base para futuros trabajos. Esta sección muestra áreas de exploración, no proyectos terminados ni experiencia profesional que todavía no tengo.':'I am currently defining my creative focus and building a foundation for future work. This section shows areas I am exploring, not finished projects or professional experience I do not yet have.'}</p></header><div className="grid gap-4 sm:grid-cols-2">{items.map(({icon:Icon,title,desc},i)=><article key={title} className="rounded-[1.5rem] border border-white/10 bg-[#15141d]/80 p-6 sm:p-7"><div className="mb-6 flex items-center justify-between"><span className="mono-label text-[10px] tracking-[0.2em] text-slate-500">0{i+1} / 04</span><span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-arcane-300/20 bg-arcane-400/10 text-arcane-200"><Icon className="h-5 w-5"/></span></div><h3 className="font-display text-lg font-semibold text-white">{title}</h3><p className="mt-3 text-sm leading-7 text-slate-400">{desc}</p></article>)}</div><div className="mt-6 flex items-start gap-3 rounded-2xl border border-arcane-300/20 bg-arcane-400/[0.06] p-5"><CircleDot className="mt-1 h-4 w-4 shrink-0 text-arcane-200"/><div><p className="text-sm font-semibold text-white">{es?'Estado actual':'Current status'}</p><p className="mt-2 text-sm leading-7 text-slate-300">{es?'En etapa de aprendizaje y preparación. El siguiente paso será desarrollar propuestas propias y documentar el proceso.':'In a learning and preparation stage. The next step is to develop original concepts and document the process.'}</p></div><ArrowRight className="mt-1 ml-auto h-4 w-4 shrink-0 text-slate-500"/></div></div></section>}

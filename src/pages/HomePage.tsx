@@ -3,7 +3,7 @@ import { useLang } from '@/i18n/LangContext';
 
 const links = [
   { href: '/about', number: '01', es: 'Sobre mí', en: 'About me', detailEs: 'Mi historia, intereses y forma de trabajar.', detailEn: 'My story, interests and approach.' },
-  { href: '/stack', number: '02', es: 'Tecnologías', en: 'Technologies', detailEs: 'Herramientas y áreas que estoy explorando.', detailEn: 'Tools and areas I am exploring.' },
+  { href: '/stack', number: '02', es: 'Áreas de interés', en: 'Areas of interest', detailEs: 'Diseño de prendas, uniformes y espacios.', detailEn: 'Clothing, uniform and space design.' },
   { href: '/projects', number: '03', es: 'Proyectos', en: 'Projects', detailEs: 'Experimentos, procesos y trabajos en desarrollo.', detailEn: 'Experiments, process and work in progress.' },
   { href: '/journey', number: '04', es: 'Trayectoria', en: 'Journey', detailEs: 'Una bitácora de aprendizaje y próximos pasos.', detailEn: 'A log of learning and next steps.' },
 ];
@@ -41,7 +41,7 @@ export default function HomePage() {
           <div className="mt-5 grid gap-4 sm:grid-cols-3">
             {[
               {href:'/status',es:'Estado',en:'Status',subEs:'Qué está en marcha',subEn:'What is in progress'},
-              {href:'/availability',es:'Disponibilidad',en:'Availability',subEs:'Horarios orientativos',subEn:'Indicative schedule'},
+              {href:'/availability',es:'Disponibilidad',en:'Availability',subEs:'Disponibilidad por confirmar',subEn:'Availability to be confirmed'},
               {href:'/contact',es:'Contacto',en:'Contact',subEs:'Canales y novedades',subEn:'Channels and updates'},
             ].map((item) => <a key={item.href} href={item.href} className="rounded-2xl border border-white/[0.08] bg-[#11131a]/55 p-5 transition hover:border-arcane-300/30"><span className="block text-sm font-medium text-slate-200">{es ? item.es : item.en}</span><span className="mt-2 block text-xs text-slate-500">{es ? item.subEs : item.subEn}</span></a>)}
           </div>

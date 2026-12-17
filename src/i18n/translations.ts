@@ -5,7 +5,7 @@ export const translations = {
     nav: {
       home: 'Inicio',
       about: 'Sobre mí',
-      stack: 'Stack y enfoque',
+      stack: 'Áreas de interés',
       projects: 'Proyectos',
       journey: 'Trayectoria',
       status: 'Estado',
@@ -191,7 +191,7 @@ export const translations = {
     nav: {
       home: 'Home',
       about: 'About me',
-      stack: 'Stack & focus',
+      stack: 'Areas of interest',
       projects: 'Projects',
       journey: 'Journey',
       status: 'Status',
@@ -212,9 +212,9 @@ export const translations = {
     about: {
       title: 'About me',
       subtitle: 'My interest in design and creativity',
-      p1: "I'm InochiNoAijo. I'm interested in building digital tools and exploring how software development can solve real needs for online communities.",
-      p2: "Part of that interest is Discord: designing clear server structures and straightforward experiences for the people who use them.",
-      p3: 'This portfolio documents what I am learning, what I have built and what I still need to improve.',
+      p1: "I am InochiNoAijo. I am interested in clothing design, uniforms, space decoration and visual creativity. I enjoy exploring how colours, shapes, materials and details can communicate an idea and create a distinctive identity.",
+      p2: "I am at a stage of exploration and learning. I want to broaden my visual perspective, study different references and gradually turn ideas into original concepts, considering both appearance and function.",
+      p3: 'This portfolio brings together my interests and my process. My goal is to prepare for opportunities related to decoration and clothing design, contributing creativity, initiative, responsibility and a willingness to learn.',
       highlights: {
         learning: 'Learning in progress',
         focus: 'JavaScript and Python',
