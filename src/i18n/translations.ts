@@ -110,8 +110,8 @@ export const translations = {
     },
     contact: {
       title: 'Contacto',
-      subtitle: 'Todavía no hay canales públicos disponibles',
-      intro: 'Cuando defina una vía de contacto, la publicaré aquí.',
+      subtitle: 'Canales para conectar y conversar',
+      intro: 'GitHub está disponible. Añadiré Discord y WhatsApp cuando decida publicar esos datos.',
       pendingNote: 'En preparación'
     },
     footer: {
@@ -296,8 +296,8 @@ export const translations = {
     },
     contact: {
       title: 'Contact',
-      subtitle: 'No public contact channels are available yet',
-      intro: 'I will publish a contact method here once I have chosen one to share.',
+      subtitle: 'Ways to connect and talk',
+      intro: 'GitHub is available. I will add Discord and WhatsApp once I decide to make those details public.',
       pendingNote: 'In preparation'
     },
     footer: {
