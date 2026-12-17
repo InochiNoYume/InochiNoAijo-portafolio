@@ -25,6 +25,7 @@ export default function LanguageToggle({ compact = false }: { compact?: boolean 
                 : 'text-slate-400 hover:text-slate-200'
             }`}
             aria-pressed={lang === opt.code}
+            aria-label={opt.code === 'en' ? 'Switch language to English' : 'Cambiar idioma a español'}
           >
             {opt.code}
           </button>
@@ -38,7 +39,8 @@ export default function LanguageToggle({ compact = false }: { compact?: boolean 
       <button
         onClick={() => setOpen(!open)}
         className="flex items-center gap-2 rounded-full border border-white/10 bg-night-800/60 px-4 py-2 text-sm text-slate-300 backdrop-blur-md transition-all duration-300 hover:border-arcane-500/50 hover:text-white"
-        aria-label="Change language"
+        aria-label={t.common.langLabel}
+        aria-expanded={open}
       >
         <Languages className="h-4 w-4 text-arcane-400" />
         <span className="uppercase tracking-wider font-medium">{lang}</span>
@@ -46,7 +48,7 @@ export default function LanguageToggle({ compact = false }: { compact?: boolean 
 
       {open && (
         <>
-          <div className="fixed inset-0 z-40" onClick={() => setOpen(false)} />
+          <button type="button" className="fixed inset-0 z-40 cursor-default" onClick={() => setOpen(false)} aria-label={t.common.closeMenu} />
           <div className="absolute right-0 mt-2 w-40 z-50 overflow-hidden rounded-2xl border border-white/10 bg-night-800/90 backdrop-blur-xl shadow-2xl">
             {options.map((opt) => (
               <button
