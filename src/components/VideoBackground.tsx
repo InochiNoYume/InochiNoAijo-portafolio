@@ -24,7 +24,7 @@ export default function VideoBackground() {
         <video
           ref={videoRef}
           className="absolute inset-0 h-full w-full object-cover opacity-30 mix-blend-screen"
-          src="/videos/homura.mp4"
+          src="/videos/Madoka%20Magica%20-%20The%20Battle%20Pentagram%E3%80%8CTransformation%20Scene%20~%20Homura%20Akemi%E3%80%8D.mp4"
           autoPlay
           loop
           muted
