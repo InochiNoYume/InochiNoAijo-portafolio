@@ -73,6 +73,20 @@
     outline-offset: 4px;
   }
 
+  .skip-link {
+    position: fixed;
+    z-index: 100;
+    top: .75rem;
+    left: .75rem;
+    transform: translateY(-180%);
+    padding: .75rem 1rem;
+    color: #101116;
+    background: #D8D4E5;
+    font-weight: 600;
+  }
+
+  .skip-link:focus { transform: translateY(0); }
+
   ::-webkit-scrollbar { width: 10px; }
   ::-webkit-scrollbar-track { background: var(--color-obsidian); }
   ::-webkit-scrollbar-thumb {
