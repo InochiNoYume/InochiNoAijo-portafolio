@@ -24,7 +24,7 @@ export default function Hero() {
           </p>
 
           <div className="mt-10 flex flex-col items-center gap-4 animate-fade-up [animation-delay:600ms] sm:flex-row md:justify-start">
-            <a href="#stack" className="group flex w-full items-center justify-center gap-2 rounded-full bg-arcane-500 px-8 py-3.5 font-semibold text-white shadow-[0_0_24px_rgba(139,92,246,0.4)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-arcane-400 sm:w-auto">
+            <a href="#stack" className="group flex w-full items-center justify-center gap-2 rounded-full bg-arcane-600 px-8 py-3.5 font-semibold text-white shadow-[0_0_24px_rgba(139,92,246,0.4)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-arcane-700 sm:w-auto">
               {t.hero.ctaProjects}
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
