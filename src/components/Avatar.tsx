@@ -21,7 +21,7 @@ export default function Avatar({ size = 'lg' }: { size?: 'lg' | 'sm' }) {
         {imgOk ? (
           <img
             src="/images/images_(1).jpeg"
-            alt="Avatar de InochiNoAijo"
+            alt="InochiNoAijo profile picture"
             className="h-full w-full object-cover object-center"
             onError={() => setImgOk(false)}
           />
