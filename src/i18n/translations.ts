@@ -7,6 +7,7 @@ export const translations = {
       about: 'Sobre mí',
       stack: 'Stack y enfoque',
       status: 'Estado',
+      hours: 'Horarios',
       contact: 'Contacto',
     },
     hero: {
@@ -95,6 +96,16 @@ export const translations = {
       next: 'Publicar mi primer bot funcional en GitHub.',
       badge: 'Ideas en preparación',
     },
+    hours: {
+      title: 'Horarios de atención',
+      subtitle: 'Disponibilidad semanal · Hora de Chile',
+      weekdays: 'Lunes a viernes',
+      weekdayTime: '10:00 a 19:00',
+      weekend: 'Sábados y domingos',
+      weekendTime: '12:00 a 18:00',
+      timezone: 'Todos los horarios corresponden a Chile continental (America/Santiago).',
+      note: 'La disponibilidad puede variar en días festivos o por avisos especiales.',
+    },
     contact: {
       title: 'Contacto',
       subtitle: 'Todavía no hay canales públicos disponibles',
@@ -180,6 +191,7 @@ export const translations = {
       about: 'About me',
       stack: 'Stack & focus',
       status: 'Status',
+      hours: 'Hours',
       contact: 'Contact',
     },
     hero: {
@@ -267,6 +279,16 @@ export const translations = {
       nextLabel: 'Next step',
       next: 'Publishing my first functional bot on GitHub.',
       badge: 'Ideas in progress',
+    },
+    hours: {
+      title: 'Availability hours',
+      subtitle: 'Weekly schedule · Chile time',
+      weekdays: 'Monday to Friday',
+      weekdayTime: '10:00 AM – 7:00 PM',
+      weekend: 'Saturday and Sunday',
+      weekendTime: '12:00 PM – 6:00 PM',
+      timezone: 'All times are Chile continental time (America/Santiago).',
+      note: 'Availability may vary on public holidays or due to special notices.',
     },
     contact: {
       title: 'Contact',
