@@ -4,7 +4,7 @@ import { useLang } from './LangContext';
 import type { Lang } from './translations';
 
 export default function LanguageToggle({ compact = false }: { compact?: boolean }) {
-  const { lang, setLang } = useLang();
+  const { lang, setLang, t } = useLang();
   const [open, setOpen] = useState(false);
 
   const options: { code: Lang; label: string }[] = [
