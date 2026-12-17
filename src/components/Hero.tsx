@@ -65,7 +65,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <a href="#about" className="absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-1 text-slate-500 transition-colors hover:text-arcane-300" aria-label={t.hero.scroll}>
+      <a href="#home-sections" className="absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-1 text-slate-500 transition-colors hover:text-arcane-300" aria-label={t.hero.scroll}>
         <span className="mono-label text-[10px]">{t.hero.scroll}</span>
         <ChevronDown className="h-5 w-5 animate-bounce" />
       </a>
