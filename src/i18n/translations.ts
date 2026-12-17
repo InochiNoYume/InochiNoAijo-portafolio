@@ -41,12 +41,12 @@ export const translations = {
       subtitle: 'Áreas de Discord que quiero desarrollar',
       note: 'Los niveles describen mi enfoque actual de aprendizaje; no son certificaciones ni una medida formal de dominio.',
       nodejs: {
-        name: 'Diseño de prendas',
+        name: 'Estructura de servidores',
         desc: 'Explorar la estructura y configuración de servidores, desde canales y categorías hasta roles, permisos y experiencia de los miembros.',
         level: 'Enfoque principal',
       },
       python: {
-        name: 'Diseño de uniformes',
+        name: 'Desarrollo de bots',
         desc: 'Aprender cómo funcionan los bots de Discord, sus comandos, eventos, respuestas y conexión con las necesidades de una comunidad.',
         level: 'Uso secundario',
       },
@@ -54,7 +54,7 @@ export const translations = {
         title: 'Áreas iniciales',
         commands: {
           name: 'Comandos y automatización',
-          desc: 'Observar estilos, combinaciones de color, materiales, formas y soluciones visuales para ampliar mi criterio creativo.',
+          desc: 'Explorar comandos, automatizaciones y herramientas que respondan a necesidades concretas de una comunidad.',
         },
         moderation: {
           name: 'Moderación',
@@ -62,11 +62,11 @@ export const translations = {
         },
         structure: {
           name: 'Estructura de servidores',
-          desc: 'Convertir intereses e inspiraciones en ejercicios y propuestas propias, aprendiendo a explicar las decisiones detrás de cada idea.',
+          desc: 'Organizar canales, categorías, roles y permisos para que un servidor sea claro y fácil de utilizar.',
         },
         welcome: {
           name: 'Bienvenida y roles',
-          desc: 'Diseño de mensajes de bienvenida y asignación automática de roles para orientar a los nuevos miembros.',
+          desc: 'Configurar mensajes de bienvenida y asignación de roles para orientar a los nuevos miembros.',
         },
       },
     },
@@ -144,7 +144,7 @@ export const translations = {
       },
       s5: {
         title: '5. Propiedad de terceros',
-        body: 'Discord, Diseño de prendas, Python y otros nombres mencionados son marcas de sus respectivos propietarios. Este sitio no está afiliado a Discord Inc. Puella Magi Madoka Magica y Homura Akemi pertenecen a sus respectivos titulares de derechos. Las referencias a estas obras se incluyen con fines de identificación y afinidad como fan.',
+        body: 'Discord y los nombres de tecnologías o servicios mencionados son marcas de sus respectivos propietarios. Este sitio no está afiliado a Discord Inc. Puella Magi Madoka Magica y Homura Akemi pertenecen a sus respectivos titulares de derechos. Las referencias a estas obras se incluyen con fines de identificación y afinidad como fan.',
       },
       s6: {
         title: '6. Limitación de responsabilidad',
@@ -243,8 +243,8 @@ export const translations = {
           desc: 'Exploring palettes, contrast, textures and visual elements to communicate an idea.',
         },
         moderation: {
-          name: 'Space decoration',
-          desc: 'Looking at how layout, objects and materials can transform a space.',
+          name: 'Server organization',
+          desc: 'Exploring how channels, categories, roles and permissions work together in a server.',
         },
         structure: {
           name: 'Creative process',
@@ -259,27 +259,27 @@ export const translations = {
     status: {
       title: 'In development',
       subtitle: 'Ideas and next goals',
-      intro: "I am defining my creative focus and preparing a foundation for future work. These are areas I am exploring, not finished projects or professional experience.",
+      intro: "I am developing my understanding of Discord and preparing personal experiments. These are learning areas, not finished projects or professional services.",
       concepts: {
         c1: {
-          name: 'Garment exploration',
+          name: 'Discord bot experiments',
           desc: 'Researching Discord bot ideas, useful commands and automations for online communities.',
         },
         c2: {
-          name: 'Visual identity',
+          name: 'Server configuration',
           desc: 'Testing server structures, role systems, permissions and welcome flows that make communities easier to navigate.',
         },
         c3: {
-          name: 'Ideas for spaces',
+          name: 'Moderation tools',
           desc: 'Exploring moderation tools, logs and utilities that help organize a community.',
         },
         c4: {
           name: 'Portfolio in progress',
-          desc: 'Preparing and documenting original work before adding it to the projects section.',
+          desc: 'Preparing and documenting personal Discord projects before adding them to the projects section.',
         },
       },
       currentLabel: 'In progress',
-      current: 'Exploring styles, materials, combinations and techniques to turn ideas into visual concepts.',
+      current: 'Exploring bot commands, server organization and community tools through personal experiments.',
       nextLabel: 'Next step',
       next: 'Building and improving personal Discord projects, documenting what I learn and publishing work when it is ready to share.',
       badge: 'Ideas in progress',
