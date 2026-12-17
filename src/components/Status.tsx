@@ -20,7 +20,7 @@ export default function Status() {
   return (
     <section id="status" className="relative px-4 py-24">
       <div className="mx-auto max-w-5xl">
-        <SectionHeading index="03" label="IN PROGRESS" title={t.status.title} subtitle={t.status.subtitle} />
+        <SectionHeading index="03" label={t.common.sectionLabels.progress} title={t.status.title} subtitle={t.status.subtitle} />
 
         <div className="glass-panel relative overflow-hidden p-8 md:p-10">
           <div className="mb-6 flex w-fit items-center gap-2 border border-amber-400/30 bg-amber-400/10 px-3 py-1.5">
