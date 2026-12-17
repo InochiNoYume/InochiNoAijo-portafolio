@@ -56,7 +56,6 @@ export default function VideoBackground() {
   const showVideo = motionAllowed && !videoFailed && !dataSaver;
   return <div className="inochi-ambient pointer-events-none fixed inset-0 z-0 overflow-hidden bg-night-950" aria-hidden="true">
     <div className="absolute inset-0 bg-[linear-gradient(145deg,#101116_0%,#171520_48%,#0b0c11_100%)]" />
-    <div className="inochi-ambient__poster absolute inset-0" />
     <video ref={videoRef} className={`inochi-ambient__video absolute inset-0 h-full w-full object-cover object-center ${showVideo ? 'opacity-[0.24] sm:opacity-[0.3]' : 'opacity-0'}`} src={VIDEO_SOURCE} poster="/images/images_(1).jpeg" loop muted playsInline preload="metadata" disablePictureInPicture onError={() => setVideoFailed(true)} />
     <div className="absolute inset-0 bg-[#101116]/45" />
     <div className="absolute inset-0 bg-gradient-to-b from-[#101116]/25 to-[#101116]/70" />
