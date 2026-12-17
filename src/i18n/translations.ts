@@ -355,7 +355,7 @@ export const translations = {
       },
       s3: {
         title: '3. Contact',
-        body: 'The contact section is not enabled yet, and this site does not request personal information through forms.',
+        body: 'The contact section links to external Discord and GitHub profiles. This site has no forms and does not receive or store messages you send through those services.',
       },
       s4: {
         title: '4. Changes to this policy',
