@@ -9,11 +9,8 @@ export default function Hero() {
     <section id="home" className="relative flex min-h-screen items-center px-4 pb-16 pt-28 md:pt-24">
       <div className="mx-auto grid w-full max-w-6xl items-center gap-14 md:grid-cols-[1.08fr_0.92fr] md:gap-10">
         <div className="order-2 text-center md:order-1 md:text-left">
-          <div className="eyebrow mb-6 inline-flex max-w-full items-center gap-2 border border-arcane-400/30 bg-arcane-500/10 px-4 py-2 text-[10px] text-emerald-300 animate-fade-up [animation-delay:200ms]">
-            <span className="relative flex h-2 w-2 shrink-0">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
-            </span>
+          <div className="eyebrow mb-6 inline-flex max-w-full items-center gap-2 border border-arcane-400/30 bg-arcane-500/10 px-4 py-2 text-[10px] text-arcane-200 animate-fade-up [animation-delay:200ms]">
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-arcane-300" aria-hidden="true" />
             <span>{t.hero.available}</span>
           </div>
 
@@ -50,7 +47,7 @@ export default function Hero() {
             <div className="absolute -left-3 bottom-16 h-12 w-12 rounded-full border border-arcane-400/20" />
             <div className="mono-label mb-6 flex items-center justify-between border-b border-white/10 pb-4 text-[10px] text-slate-500">
               <span>PROFILE // 01</span>
-              <span className="text-emerald-300">ONLINE</span>
+              <span className="text-arcane-200">IN PROGRESS</span>
             </div>
             <div className="flex justify-center py-4 md:py-6"><Avatar /></div>
             <div className="mt-6 grid grid-cols-3 gap-2">
