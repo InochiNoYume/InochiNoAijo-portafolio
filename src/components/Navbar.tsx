@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, X, Home, User, Layers, Radio, Mail } from 'lucide-react';
+import { Menu, X, Home, User, Layers, Radio, Clock3, Mail } from 'lucide-react';
 import { useLang } from '@/i18n/LangContext';
 import LanguageToggle from '@/i18n/LanguageToggle';
 
@@ -8,6 +8,7 @@ const SECTIONS = [
   { id: 'about', icon: User, key: 'about' },
   { id: 'stack', icon: Layers, key: 'stack' },
   { id: 'status', icon: Radio, key: 'status' },
+  { id: 'hours', icon: Clock3, key: 'hours' },
   { id: 'contact', icon: Mail, key: 'contact' },
 ] as const;
 
