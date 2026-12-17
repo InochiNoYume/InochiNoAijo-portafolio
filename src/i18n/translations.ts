@@ -162,6 +162,8 @@ export const translations = {
     },
     common: {
       langLabel: 'Cambiar idioma',
+      closeMenu: 'Cerrar menú',
+      primaryNav: 'Navegación principal',
       page404: 'Página no encontrada',
       goHome: 'Ir al inicio',
     },
@@ -327,6 +329,8 @@ export const translations = {
     },
     common: {
       langLabel: 'Switch language',
+      closeMenu: 'Close menu',
+      primaryNav: 'Primary navigation',
       page404: 'Page not found',
       goHome: 'Go home',
     },
@@ -335,4 +339,3 @@ export const translations = {
 
 export type Translations = typeof translations.es;
 
-export const CONTACT_LINKS = { github: 'https://github.com/InochiNoYume' };
