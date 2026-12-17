@@ -21,7 +21,7 @@ export default function LanguageToggle({ compact = false }: { compact?: boolean 
             onClick={() => setLang(opt.code)}
             className={`px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 ${
               lang === opt.code
-                ? 'bg-arcane-500 text-white shadow-[0_0_12px_rgba(139,92,246,0.5)]'
+                ? 'bg-arcane-600 text-white shadow-[0_0_12px_rgba(139,92,246,0.5)]'
                 : 'text-slate-400 hover:text-slate-200'
             }`}
             aria-pressed={lang === opt.code}
