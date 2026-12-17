@@ -35,12 +35,12 @@ export default function JourneyPage() {
     },
     {
       icon: Rocket,
-      label: es ? 'A FUTURO' : 'FUTURE',
-      title: es ? 'Publicar proyectos' : 'Publishing projects',
+      label: es ? 'PUBLICADO' : 'PUBLISHED',
+      title: es ? 'Presentar proyectos' : 'Showcasing projects',
       description: es
-        ? 'Incorporar aquí herramientas y trabajos personales cuando estén funcionales, probados y acompañados de una explicación clara.'
-        : 'Adding personal tools and projects here once they are functional, tested and accompanied by a clear explanation.',
-      state: es ? 'Próximamente' : 'Coming soon',
+        ? 'Mi portafolio personal ya está publicado y reúne información sobre mí, mis intereses en Discord y comunidades digitales, y mi proceso de aprendizaje. Seguiré incorporando otros trabajos cuando estén terminados y documentados.'
+        : 'My personal portfolio is now live, bringing together information about me, my interests in Discord and digital communities, and my learning journey. I will add other work as it is completed and documented.',
+      state: es ? 'Portafolio en línea' : 'Portfolio live',
     },
   ];
 
