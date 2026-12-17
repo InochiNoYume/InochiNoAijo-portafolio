@@ -1,5 +1,5 @@
 import { SectionHeading } from '@/components/SectionHeading';
-import { Github, MessageCircle, MessagesSquare, ArrowUpRight, Clock3 } from 'lucide-react';
+import { Github, MessageCircle, MessagesSquare, ArrowUpRight, Clock3, Phone } from 'lucide-react';
 import { useLang } from '@/i18n/LangContext';
 
 export default function Contact() {
@@ -7,6 +7,13 @@ export default function Contact() {
   const es = lang === 'es';
 
   const channels = [
+    {
+      name: 'WhatsApp',
+      description: es ? 'Contacto público para mensajes directos' : 'Public contact for direct messages',
+      icon: Phone,
+      available: true,
+      href: 'https://wa.me/56935171879',
+    },
     {
       name: 'Discord',
       description: es ? 'Mi perfil personal para conversar sobre Discord y comunidades' : 'My personal profile for conversations about Discord and communities',
@@ -33,10 +40,10 @@ export default function Contact() {
           </span>
           <p className="max-w-xl text-base leading-8 text-slate-200">
             {es
-              ? 'Puedes encontrarme en Discord o revisar mis repositorios y actividad pública en GitHub.'
-              : 'You can find me on Discord or explore my repositories and public activity on GitHub.'}
+              ? 'Puedes contactarme por WhatsApp o Discord, y revisar mis repositorios y actividad pública en GitHub.'
+              : 'You can contact me through WhatsApp or Discord, and explore my repositories and public activity on GitHub.'}
           </p>
-          <div className="mt-9 grid w-full gap-3 text-left sm:grid-cols-2">
+          <div className="mt-9 grid w-full gap-3 text-left sm:grid-cols-3">
             {channels.map(({ name, description, icon: Icon, available, href }) => {
               const content = (
                 <>
