@@ -323,7 +323,7 @@ export const translations = {
       },
       s3: {
         title: '3. Contact',
-        body: 'If you message me on Discord or WhatsApp, your conversation is subject to that platform\'s policies. I will never share your personal information with third parties.',
+        body: 'The contact section is not enabled yet, and this site does not request personal information through forms.',
       },
       s4: {
         title: '4. Changes to this policy',
