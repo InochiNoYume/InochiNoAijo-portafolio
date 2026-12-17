@@ -6,6 +6,7 @@ import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Stack from '@/components/Stack';
 import Status from '@/components/Status';
+import Hours from '@/components/Hours';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import LegalPage from '@/components/LegalPage';
@@ -37,6 +38,7 @@ function Site() {
         <About />
         <Stack />
         <Status />
+        <Hours />
         <Contact />
       </main>
       <Footer onOpenLegal={openLegal} />
