@@ -111,7 +111,7 @@ export const translations = {
     contact: {
       title: 'Contacto',
       subtitle: 'Canales para conectar y conversar',
-      intro: 'Puedes encontrarme en Discord o revisar mis repositorios y actividad pública en GitHub.',
+      intro: 'Puedes contactarme por WhatsApp o Discord, y revisar mis repositorios y actividad pública en GitHub.',
       pendingNote: 'Canales disponibles'
     },
     footer: {
@@ -165,11 +165,11 @@ export const translations = {
       },
       s2: {
         title: '2. Enlaces externos',
-        body: 'Este sitio incluye enlaces externos a Discord y GitHub. Si accedes a esos servicios, se aplicarán sus respectivas políticas de privacidad. No hay formularios de contacto ni se recopilan mensajes desde este sitio.',
+        body: 'Este sitio incluye enlaces externos a WhatsApp, Discord y GitHub. Si accedes a esos servicios, se aplicarán sus respectivas políticas de privacidad. No hay formularios de contacto ni se recopilan mensajes desde este sitio.',
       },
       s3: {
         title: '3. Contacto',
-        body: 'La sección de contacto enlaza a perfiles externos de Discord y GitHub. Este sitio no incorpora formularios ni recibe o almacena los mensajes que envíes mediante esos servicios.',
+        body: 'La sección de contacto enlaza a WhatsApp, Discord y GitHub. Este sitio no incorpora formularios ni recibe o almacena los mensajes que envíes mediante esos servicios.',
       },
       s4: {
         title: '4. Cambios en esta política',
@@ -297,7 +297,7 @@ export const translations = {
     contact: {
       title: 'Contact',
       subtitle: 'Ways to connect and talk',
-      intro: 'You can find me on Discord or explore my repositories and public activity on GitHub.',
+      intro: 'You can contact me through WhatsApp or Discord, and explore my repositories and public activity on GitHub.',
       pendingNote: 'Available channels'
     },
     footer: {
@@ -351,11 +351,11 @@ export const translations = {
       },
       s2: {
         title: '2. External links',
-        body: 'This site includes external links to Discord and GitHub. If you visit those services, their respective privacy policies will apply. There are no contact forms and this site does not collect messages.',
+        body: 'This site includes external links to WhatsApp, Discord and GitHub. If you visit those services, their respective privacy policies will apply. There are no contact forms and this site does not collect messages.',
       },
       s3: {
         title: '3. Contact',
-        body: 'The contact section links to external Discord and GitHub profiles. This site has no forms and does not receive or store messages you send through those services.',
+        body: 'The contact section links to WhatsApp, Discord and GitHub. This site has no forms and does not receive or store messages you send through those services.',
       },
       s4: {
         title: '4. Changes to this policy',
