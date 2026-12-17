@@ -194,7 +194,7 @@ export const translations = {
       subtitle: 'Who is behind the keyboard',
       p1: "I'm InochiNoAijo. I'm interested in building digital tools and exploring how software development can solve real needs for online communities.",
       p2: "Part of that interest is Discord: designing clear server structures and straightforward experiences for the people who use them.",
-      p3: 'This portfolio documents what I am learning, what I have built and what I still need to improve.'
+      p3: 'This portfolio documents what I am learning, what I have built and what I still need to improve.',
       highlights: {
         learning: 'Learning in progress',
         focus: 'JavaScript and Python',
