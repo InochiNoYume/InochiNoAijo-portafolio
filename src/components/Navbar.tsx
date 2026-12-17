@@ -52,7 +52,7 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto max-w-6xl px-4">
-        <nav aria-label={t.common.primaryNav} 
+        <nav aria-label={t.common.primaryNav}
           className={`flex items-center justify-between rounded-full px-4 py-2.5 transition-all duration-500 ${
             scrolled
               ? 'bg-night-900/80 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(10,6,18,0.6)]'
@@ -88,7 +88,7 @@ export default function Navbar() {
               onClick={() => setMobileOpen(!mobileOpen)}
               aria-expanded={mobileOpen}
               aria-controls="mobile-navigation"
-              aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              aria-label={mobileOpen ? t.common.closeNavigation : t.common.openNavigation}
               className="md:hidden rounded-full border border-white/10 bg-night-800/60 p-2.5 text-slate-300 backdrop-blur-md transition-colors hover:text-white"
             >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
