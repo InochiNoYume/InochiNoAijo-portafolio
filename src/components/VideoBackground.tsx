@@ -62,7 +62,6 @@ export default function VideoBackground() {
         loop
         muted
         playsInline
-        playsInline
         preload="metadata"
         disablePictureInPicture
         onError={() => setVideoFailed(true)}
