@@ -21,9 +21,9 @@ export const translations = {
     about: {
       title: 'Sobre mí',
       subtitle: 'Quién está detrás del teclado',
-      p1: 'Soy InochiNoAijo y estoy aprendiendo a desarrollar bots para Discord. Mi foco principal es JavaScript con Node.js, y también estoy explorando Python. Me interesa crear herramientas que ayuden a organizar y gestionar comunidades.',
-      p2: 'También me interesa la organización de servidores: diseñar categorías y canales, configurar roles y definir permisos de forma clara.',
-      p3: 'Quiero que este portafolio muestre mi proceso con honestidad: lo que estoy explorando, lo que consigo construir y lo que todavía necesito mejorar.',
+      p1: 'Soy InochiNoAijo. Me interesa crear herramientas digitales y descubrir cómo el desarrollo de software puede resolver necesidades reales de las comunidades en línea.',
+      p2: 'Una parte de ese interés está en Discord: pensar estructuras claras para los servidores y experiencias sencillas para quienes participan en ellos.',
+      p3: "Este espacio documenta mi aprendizaje sin presentar ideas como proyectos terminados ni conocimientos que todavía estoy desarrollando.",
       highlights: {
         learning: 'En formación',
         focus: 'JavaScript y Python',
@@ -100,10 +100,10 @@ export const translations = {
     },
     footer: {
       rights: 'Todos los derechos reservados.',
-      terms: 'Términos y Servicios',
+      terms: 'Términos de uso',
       privacy: 'Política de Privacidad',
       copyright: 'Copyright',
-      madeWith: 'Hecho con dedicación.',
+      madeWith: 'Un espacio personal en constante evolución.',
       backToTop: 'Volver arriba',
     },
     terms: {
@@ -191,9 +191,9 @@ export const translations = {
     about: {
       title: 'About me',
       subtitle: 'Who is behind the keyboard',
-      p1: "I'm InochiNoAijo, and I'm learning to develop bots for Discord. My main focus is JavaScript with Node.js, and I'm also exploring Python. I'm interested in building tools that help organize and manage online communities.",
-      p2: "I'm also interested in server organization: planning categories and channels, configuring roles and setting clear permissions.",
-      p3: 'I want this portfolio to show my process honestly: what I'm exploring, what I manage to build and what I still need to improve.',
+      p1: "I'm InochiNoAijo. I'm interested in building digital tools and exploring how software development can solve real needs for online communities.",
+      p2: "Part of that interest is Discord: designing clear server structures and straightforward experiences for the people who use them.",
+      p3: "This space documents my learning without presenting ideas as finished projects or skills I'm still developing as mastered.",
       highlights: {
         learning: 'Learning in progress',
         focus: 'JavaScript and Python',
@@ -273,7 +273,7 @@ export const translations = {
       terms: 'Terms of Service',
       privacy: 'Privacy Policy',
       copyright: 'Copyright',
-      madeWith: 'Made with care.',
+      madeWith: 'A personal space, always evolving.',
       backToTop: 'Back to top',
     },
     terms: {
