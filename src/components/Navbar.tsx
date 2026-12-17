@@ -18,14 +18,12 @@ export default function Navbar() {
  const {t}=useLang();
  const [scrolled,setScrolled]=useState(false);
  const [mobileOpen,setMobileOpen]=useState(false);
- const [active,setActive]=useState(window.location.pathname);
  useEffect(()=>{
   const onScroll=()=>setScrolled(window.scrollY>24);
-  const onPath=()=>{setActive(window.location.pathname);setMobileOpen(false);};
   window.addEventListener('scroll',onScroll,{passive:true});
-  window.addEventListener('popstate',onPath);
-  return ()=>{window.removeEventListener('scroll',onScroll);window.removeEventListener('popstate',onPath);};
+  return ()=>window.removeEventListener('scroll',onScroll);
  },[]);
+ const active=window.location.pathname.replace(/\\/$/,'') || '/';
  const navItems=ITEMS.map(({href,icon:Icon,key})=>({href,Icon,label:t.nav[key as keyof typeof t.nav]}));
  return <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${scrolled?'py-2':'py-4'}`}>
   <div className="mx-auto max-w-6xl px-4">
