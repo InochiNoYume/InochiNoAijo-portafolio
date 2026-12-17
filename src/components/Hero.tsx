@@ -46,8 +46,8 @@ export default function Hero() {
             <div className="absolute -right-2 top-10 h-20 w-20 rounded-full border border-arcane-300/20" />
             <div className="absolute -left-3 bottom-16 h-12 w-12 rounded-full border border-arcane-400/20" />
             <div className="mono-label mb-6 flex items-center justify-between border-b border-white/10 pb-4 text-[10px] text-slate-500">
-              <span>PROFILE // 01</span>
-              <span className="text-arcane-200">IN PROGRESS</span>
+              <span>{t.hero.profileLabel}</span>
+              <span className="text-arcane-200">{t.hero.profileStatus}</span>
             </div>
             <div className="flex justify-center py-4 md:py-6"><Avatar /></div>
             <div className="mt-6 grid grid-cols-3 gap-2">
