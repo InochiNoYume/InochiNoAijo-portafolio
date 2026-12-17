@@ -6,8 +6,10 @@ export const translations = {
       home: 'Inicio',
       about: 'Sobre mí',
       stack: 'Stack y enfoque',
+      projects: 'Proyectos',
+      journey: 'Trayectoria',
       status: 'Estado',
-      hours: 'Horarios',
+      hours: 'Disponibilidad',
       contact: 'Contacto',
     },
     hero: {
@@ -190,8 +192,10 @@ export const translations = {
       home: 'Home',
       about: 'About me',
       stack: 'Stack & focus',
+      projects: 'Projects',
+      journey: 'Journey',
       status: 'Status',
-      hours: 'Hours',
+      hours: 'Availability',
       contact: 'Contact',
     },
     hero: {
