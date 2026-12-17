@@ -14,7 +14,7 @@ export const translations = {
     },
     hero: {
       greeting: 'Hola, soy',
-      tagline: 'Me interesan el diseño de ropa, los uniformes, la decoración de espacios y la creatividad visual. En este portafolio documento mis intereses y los trabajos que vaya desarrollando.',
+      tagline: 'Me interesa Discord, la tecnología y la creación de comunidades digitales. Este espacio reúne mi aprendizaje sobre bots, automatización, organización de servidores y herramientas para mejorar la experiencia de sus miembros.',
       ctaProjects: 'Ver proyectos',
       profileLabel: 'PERFIL // 01',
       profileStatus: 'EN DESARROLLO',
@@ -25,29 +25,29 @@ export const translations = {
     },
     about: {
       title: 'Sobre mí',
-      subtitle: 'Mi interés por el diseño y la creatividad',
-      p1: 'Soy InochiNoAijo. Me interesan el diseño de ropa, los uniformes, la decoración de espacios y la creatividad visual. Me atrae cómo los colores, las formas, los materiales y los detalles pueden transmitir una idea, construir identidad y transformar tanto una prenda como un ambiente.',
-      p2: 'Estoy en una etapa de exploración y aprendizaje. Quiero ampliar mi criterio visual, observar distintas referencias y convertir poco a poco mis ideas en propuestas propias, cuidando tanto la estética como la funcionalidad.',
-      p3: "Este portafolio reúne mis intereses y mi proceso. Mi objetivo es prepararme para oportunidades relacionadas con la decoración y el diseño de ropa, aportando creatividad, iniciativa, responsabilidad y disposición para aprender.",
+      subtitle: 'Mi interés por Discord, la tecnología y las comunidades',
+      p1: 'Soy InochiNoAijo, también conocido como Inochi. Me interesa el mundo de Discord y todo lo que permite construir alrededor de una comunidad: espacios organizados, sistemas de roles, canales bien pensados, herramientas útiles y experiencias que hagan que las personas quieran participar. Me llama especialmente la atención el desarrollo de bots y la automatización de tareas que ayudan a mantener un servidor claro, dinámico y fácil de usar.',
+      p2: 'Actualmente estoy aprendiendo y experimentando. Me interesa comprender cómo se conectan las distintas partes de un servidor: permisos, categorías, canales, roles, comandos, moderación y sistemas de bienvenida. También estoy explorando la creación de bots y la lógica que hay detrás de sus funciones, avanzando paso a paso y probando ideas en proyectos personales.',
+      p3: "Este portafolio es una presentación personal y una bitácora de aprendizaje. Aquí quiero mostrar mis intereses, los experimentos que vaya realizando, los proyectos de Discord que pueda publicar y las mejoras que incorpore con el tiempo. Prefiero explicar con honestidad qué está terminado, qué sigue en desarrollo y qué conocimientos continúo aprendiendo.",
       highlights: {
         learning: 'En formación',
-        focus: 'JavaScript y Diseño de uniformes',
+        focus: 'Discord, bots y comunidades',
         community: 'Gestión de comunidades',
         honest: 'Transparencia total',
       },
     },
     stack: {
       title: 'Áreas de interés',
-      subtitle: 'Áreas creativas que quiero explorar',
+      subtitle: 'Áreas de Discord que quiero desarrollar',
       note: 'Los niveles describen mi enfoque actual de aprendizaje; no son certificaciones ni una medida formal de dominio.',
       nodejs: {
         name: 'Diseño de prendas',
-        desc: 'Explorar siluetas, combinaciones, detalles y la relación entre estética, identidad y uso cotidiano.',
+        desc: 'Explorar la estructura y configuración de servidores, desde canales y categorías hasta roles, permisos y experiencia de los miembros.',
         level: 'Enfoque principal',
       },
       python: {
         name: 'Diseño de uniformes',
-        desc: 'Me interesa cómo una prenda puede comunicar una identidad y responder a las necesidades de quienes la utilizan.',
+        desc: 'Aprender cómo funcionan los bots de Discord, sus comandos, eventos, respuestas y conexión con las necesidades de una comunidad.',
         level: 'Uso secundario',
       },
       areas: {
@@ -95,7 +95,7 @@ export const translations = {
       currentLabel: 'En progreso',
       current: 'Explorar estilos, materiales, combinaciones y técnicas para transformar ideas en propuestas visuales.',
       nextLabel: 'Siguiente paso',
-      next: 'Reunir trabajos propios, documentar procesos y prepararme para oportunidades relacionadas con el diseño y la decoración.',
+      next: 'Construir y mejorar proyectos personales de Discord, documentar lo aprendido y publicar trabajos cuando estén listos para mostrarse.',
       badge: 'Ideas en preparación',
     },
     hours: {
@@ -200,7 +200,7 @@ export const translations = {
     },
     hero: {
       greeting: "Hi, I'm",
-      tagline: 'I am interested in clothing design, uniforms, space decoration and visual creativity. This portfolio documents my interests and the work I am developing.',
+      tagline: 'I am interested in Discord, technology and building digital communities. This space documents my learning about bots, automation, server organization and tools that improve the member experience.',
       ctaProjects: 'View projects',
       profileLabel: 'PROFILE // 01',
       profileStatus: 'IN PROGRESS',
@@ -211,29 +211,29 @@ export const translations = {
     },
     about: {
       title: 'About me',
-      subtitle: 'My interest in design and creativity',
-      p1: "I am InochiNoAijo. I am interested in clothing design, uniforms, space decoration and visual creativity. I enjoy exploring how colours, shapes, materials and details can communicate an idea and create a distinctive identity.",
-      p2: "I am at a stage of exploration and learning. I want to broaden my visual perspective, study different references and gradually turn ideas into original concepts, considering both appearance and function.",
-      p3: 'This portfolio brings together my interests and my process. My goal is to prepare for opportunities related to decoration and clothing design, contributing creativity, initiative, responsibility and a willingness to learn.',
+      subtitle: 'My interest in Discord, technology and communities',
+      p1: "I am InochiNoAijo, also known as Inochi. I am interested in Discord and everything involved in building a community around it: organized spaces, thoughtful roles and channels, useful tools and experiences that encourage people to participate. I am especially curious about bot development and automation that can make a server clearer, more dynamic and easier to use.",
+      p2: "I am currently learning and experimenting. I want to understand how the different parts of a server work together: permissions, categories, channels, roles, commands, moderation and welcome systems. I am also exploring bot development and the logic behind its features, progressing step by step through personal projects.",
+      p3: 'This portfolio is a personal introduction and a record of my learning. I want to share my interests, experiments, Discord projects as they become ready, and improvements over time. I prefer to be transparent about what is complete, what is still in progress and what I am continuing to learn.',
       highlights: {
         learning: 'Learning in progress',
-        focus: 'JavaScript and Python',
+        focus: 'Discord, bots and communities',
         community: 'Community management',
         honest: 'Full transparency',
       },
     },
     stack: {
       title: 'Areas of interest',
-      subtitle: 'Creative areas I want to explore',
+      subtitle: 'Discord areas I want to develop',
       note: 'These labels describe my current learning focus; they are not certifications or formal skill ratings.',
       nodejs: {
         name: 'Node.js',
-        desc: 'Exploring garment shapes, combinations, details and the relationship between appearance, identity and everyday use.',
+        desc: 'Exploring server structure and configuration, from channels and categories to roles, permissions and member experience.',
         level: 'Main focus',
       },
       python: {
         name: 'Python',
-        desc: 'I am interested in how a garment can express an identity and respond to the needs of the people who wear it.',
+        desc: 'Learning how Discord bots work, including commands, events, responses and features that support a community.',
         level: 'Secondary use',
       },
       areas: {
@@ -263,15 +263,15 @@ export const translations = {
       concepts: {
         c1: {
           name: 'Garment exploration',
-          desc: 'Researching styles, silhouettes and details that can inspire clothing concepts.',
+          desc: 'Researching Discord bot ideas, useful commands and automations for online communities.',
         },
         c2: {
           name: 'Visual identity',
-          desc: 'Testing colour combinations, textures and references to develop a personal visual identity.',
+          desc: 'Testing server structures, role systems, permissions and welcome flows that make communities easier to navigate.',
         },
         c3: {
           name: 'Ideas for spaces',
-          desc: 'Looking at how objects, layout and materials influence a space.',
+          desc: 'Exploring moderation tools, logs and utilities that help organize a community.',
         },
         c4: {
           name: 'Portfolio in progress',
@@ -281,7 +281,7 @@ export const translations = {
       currentLabel: 'In progress',
       current: 'Exploring styles, materials, combinations and techniques to turn ideas into visual concepts.',
       nextLabel: 'Next step',
-      next: 'Building original work, documenting processes and preparing for opportunities in design and decoration.',
+      next: 'Building and improving personal Discord projects, documenting what I learn and publishing work when it is ready to share.',
       badge: 'Ideas in progress',
     },
     hours: {

@@ -1,14 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 
 const VIDEO_SOURCE = '/videos/homura.mp4';
-type NetworkInformation = { saveData?: boolean; effectiveType?: string; addEventListener?: (type: string, listener: () => void) => void; removeEventListener?: (type: string, listener: () => void) => void };
-type NavigatorWithConnection = Navigator & { connection?: NetworkInformation };
 
 export default function VideoBackground() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [motionAllowed, setMotionAllowed] = useState(false);
+  const [videoReady, setVideoReady] = useState(false);
   const [videoFailed, setVideoFailed] = useState(false);
-  const [dataSaver, setDataSaver] = useState(false);
 
   useEffect(() => {
     const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -19,46 +17,42 @@ export default function VideoBackground() {
   }, []);
 
   useEffect(() => {
-    const connection = (navigator as NavigatorWithConnection).connection;
-    const syncDataSaver = () => setDataSaver(Boolean(connection?.saveData));
-    syncDataSaver();
-    connection?.addEventListener?.('change', syncDataSaver);
-    return () => connection?.removeEventListener?.('change', syncDataSaver);
-  }, []);
-
-  useEffect(() => {
     const video = videoRef.current;
-    if (!video) return;
-    if (!motionAllowed || videoFailed || dataSaver) {
-      video.pause();
-      if (!motionAllowed) video.currentTime = 0;
-      return;
-    }
+    if (!video || !motionAllowed || videoFailed) return;
     const mobile = window.matchMedia('(max-width: 640px)').matches;
-    video.playbackRate = mobile ? 1.16 : 1.1;
+    video.playbackRate = mobile ? 1.2 : 1.12;
     video.muted = true;
+    const tryPlayback = () => {
+      if (!document.hidden) video.play().catch(() => setVideoReady(false));
+    };
     const syncVisibility = () => {
-      if (document.hidden) {
-        video.pause();
-      } else {
-        video.play().catch(() => undefined);
-      }
+      if (document.hidden) video.pause();
+      else tryPlayback();
     };
-
-    // Keep the cinematic background moving while scrolling; only pause off-screen.
     document.addEventListener('visibilitychange', syncVisibility);
-    if (!document.hidden) video.play().catch(() => undefined);
-    return () => {
-      document.removeEventListener('visibilitychange', syncVisibility);
-    };
-  }, [motionAllowed, videoFailed, dataSaver]);
+    tryPlayback();
+    return () => document.removeEventListener('visibilitychange', syncVisibility);
+  }, [motionAllowed, videoFailed]);
 
-  const showVideo = motionAllowed && !videoFailed && !dataSaver;
+  const showVideo = motionAllowed && videoReady && !videoFailed;
   return <div className="inochi-ambient pointer-events-none fixed inset-0 z-0 overflow-hidden bg-night-950" aria-hidden="true">
-    <div className="absolute inset-0 bg-[linear-gradient(145deg,#101116_0%,#171520_48%,#0b0c11_100%)]" />
     <div className="inochi-ambient__poster absolute inset-0" />
-    <video ref={videoRef} className={`inochi-ambient__video absolute inset-0 h-full w-full object-cover object-center ${showVideo ? 'opacity-[0.2] sm:opacity-[0.26]' : 'opacity-0'}`} src={VIDEO_SOURCE} poster="/images/images_(1).jpeg" loop muted playsInline preload="metadata" autoPlay disablePictureInPicture onError={() => setVideoFailed(true)} />
-    <div className="absolute inset-0 bg-[#101116]/55" />
-    <div className="absolute inset-0 bg-gradient-to-b from-[#101116]/35 to-[#101116]/78" />
+    <video
+      ref={videoRef}
+      className={`inochi-ambient__video absolute inset-0 h-full w-full object-cover object-center ${showVideo ? 'opacity-[0.62] sm:opacity-[0.68]' : 'opacity-0'}`}
+      src={VIDEO_SOURCE}
+      poster="/images/images_(1).jpeg"
+      loop
+      muted
+      playsInline
+      preload="auto"
+      autoPlay
+      disablePictureInPicture
+      onCanPlay={() => setVideoReady(true)}
+      onPlaying={() => setVideoReady(true)}
+      onError={() => setVideoFailed(true)}
+    />
+    <div className="absolute inset-0 bg-[#101116]/18" />
+    <div className="absolute inset-0 bg-gradient-to-b from-[#101116]/10 via-transparent to-[#101116]/35" />
   </div>;
 }
