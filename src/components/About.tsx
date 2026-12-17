@@ -15,7 +15,7 @@ export default function About() {
   return (
     <section id="about" className="relative px-4 py-24">
       <div className="mx-auto max-w-4xl">
-        <SectionHeading title={t.about.title} subtitle={t.about.subtitle} />
+        <SectionHeading index="01" label="IDENTITY" title={t.about.title} subtitle={t.about.subtitle} />
 
         <div className="glass-panel p-8 md:p-10">
           <div className="space-y-5 text-slate-300/90 leading-relaxed">
