@@ -9,9 +9,10 @@ export default function Contact() {
   const channels = [
     {
       name: 'Discord',
-      description: es ? 'Para conversar sobre bots y comunidades' : 'For conversations about bots and communities',
+      description: es ? 'Mi perfil personal para conversar sobre Discord y comunidades' : 'My personal profile for conversations about Discord and communities',
       icon: MessagesSquare,
-      available: false,
+      available: true,
+      href: 'https://discord.com/users/1371853450928848927',
     },
     {
       name: 'GitHub',
@@ -21,10 +22,6 @@ export default function Contact() {
       href: 'https://github.com/InochiNoYume',
     },
     {
-      name: 'WhatsApp',
-      description: es ? 'Contacto directo' : 'Direct contact',
-      icon: MessageCircle,
-      available: false,
     },
   ];
 
@@ -38,12 +35,9 @@ export default function Contact() {
           </span>
           <p className="max-w-xl text-base leading-8 text-slate-200">
             {es
-              ? 'Los canales previstos para contactar conmigo son Discord, GitHub y WhatsApp. GitHub ya está disponible; añadiré los otros datos cuando tenga los enlaces o identificadores que quiera compartir públicamente.'
-              : 'The channels I use for contact are Discord, GitHub and WhatsApp. GitHub is available now; I will add the other details once I have the links or identifiers I choose to share publicly.'}
+              ? 'Puedes encontrarme en Discord o revisar mis repositorios y actividad pública en GitHub.'
+              : 'You can find me on Discord or explore my repositories and public activity on GitHub.'}
           </p>
-          <span className="mono-label mt-7 rounded-full border border-arcane-300/25 bg-arcane-500/10 px-4 py-2 text-arcane-200">
-            {t.contact.pendingNote}
-          </span>
           <div className="mt-9 grid w-full gap-3 text-left sm:grid-cols-3">
             {channels.map(({ name, description, icon: Icon, available, href }) => {
               const content = (
@@ -74,8 +68,8 @@ export default function Contact() {
           </div>
           <p className="mt-7 max-w-lg text-xs leading-6 text-slate-500">
             {es
-              ? 'Creo bots y comunidades por pasión y como pasatiempo, no con fines comerciales ni de monetización. Estos canales son para conectar y conversar sobre mis intereses y proyectos personales.'
-              : 'I create bots and communities out of passion and as a hobby, not for commercial purposes or monetization. These channels are for connecting and talking about my interests and personal projects.'}
+              ? 'Exploro los bots y las comunidades de Discord como un pasatiempo personal. Estos canales son para conectar y conversar sobre mis intereses y mi proceso de aprendizaje.'
+              : 'I explore Discord bots and communities as a personal hobby. These channels are for connecting and talking about my interests and learning process.'}
           </p>
         </div>
       </div>
