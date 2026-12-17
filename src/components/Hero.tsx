@@ -51,7 +51,7 @@ export default function Hero() {
             </div>
             <div className="flex justify-center py-4 md:py-6"><Avatar /></div>
             <div className="mt-6 grid grid-cols-3 gap-2">
-              {['NODE.JS', 'PYTHON', 'DISCORD'].map((label) => (
+              {['DISCORD BOTS', 'SERVER SETUP', 'COMMUNITY'].map((label) => (
                 <div key={label} className="mono-label border border-white/10 bg-white/5 px-2 py-3 text-center text-[9px] text-slate-300 transition-colors hover:border-arcane-400/40 hover:text-arcane-200">
                   {label}
                 </div>
