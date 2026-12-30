@@ -20,7 +20,7 @@ export default function BackToTop() {
       title={lang === 'es' ? 'Volver arriba' : 'Back to top'}
       tabIndex={visible ? 0 : -1}
       onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-      className={`fixed bottom-5 right-5 z-[70] flex h-12 w-12 items-center justify-center rounded-full border border-rem-200/30 bg-[#171522]/90 text-rem-100 shadow-[0_10px_35px_rgba(0,0,0,.38)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-rem-200/65 hover:bg-[#29213b] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rem-200 sm:bottom-7 sm:right-7 ${visible ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-3 opacity-0'}`}
+      className={`fixed bottom-5 right-5 z-[70] flex h-12 w-12 items-center justify-center rounded-full border border-rem-200/30 bg-[#171522]/90 text-rem-200 shadow-[0_10px_35px_rgba(0,0,0,.38)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-rem-200/65 hover:bg-[#29213b] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rem-200 sm:bottom-7 sm:right-7 ${visible ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-3 opacity-0'}`}
     >
       <ArrowUp className="h-5 w-5" strokeWidth={2.2} aria-hidden="true" />
     </button>
