@@ -26,7 +26,6 @@ export default function Navbar() {
     window.addEventListener('keydown', onKey);
     return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('keydown', onKey); };
   }, []);
-  useEffect(() => { setMobileOpen(false); }, [window.location.pathname]);
   const active = window.location.pathname.replace(/\/$/, '') || '/';
   return <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${scrolled ? 'py-2' : 'py-4'}`}>
     <div className="mx-auto max-w-[1500px] px-3 sm:px-5 xl:px-8">
