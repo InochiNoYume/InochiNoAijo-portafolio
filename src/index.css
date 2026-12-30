@@ -426,3 +426,41 @@
   .inochi-ambient__video { display: none; }
   .inochi-ambient__poster { opacity: .42; }
 }
+
+
+/* Rem & Ram fan-site design tokens: cool blue for Rem, soft rose for Ram. */
+:root {
+  color-scheme: dark;
+  --color-obsidian: #0B0E14;
+  --color-graphite: #171F2B;
+  --color-violet: #70BBDD;
+  --color-silver: #E4EAF1;
+  --color-steel: #9AA8B8;
+  --line-soft: rgba(196, 213, 229, .12);
+  --line-strong: rgba(196, 213, 229, .22);
+  --surface-raised: rgba(23, 31, 43, .78);
+}
+html { background: #0B0E14; }
+body { background: #0B0E14; }
+::selection { color: #0B0E14; background: rgba(155, 215, 240, .72); }
+:focus-visible { outline-color: #9BD7F0; }
+.skip-link { background: #C5E9F8; }
+::-webkit-scrollbar-track { background: #0B0E14; }
+::-webkit-scrollbar-thumb { border-color: #0B0E14; background: #536476; }
+::-webkit-scrollbar-thumb:hover { background: #70BBDD; }
+.site-shell {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 12% 12%, rgba(112,187,221,.075), transparent 32rem),
+    radial-gradient(ellipse at 88% 28%, rgba(217,144,177,.065), transparent 34rem),
+    #0B0E14;
+}
+.site-shell::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(11,14,20,.12), rgba(11,14,20,.58));
+}
