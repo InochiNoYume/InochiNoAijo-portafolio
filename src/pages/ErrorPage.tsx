@@ -24,24 +24,24 @@ export default function ErrorPage({ code = '404' }: { code?: '403' | '404' | '50
     <main id="main-content" className="relative flex min-h-[82vh] items-center justify-center px-5 pb-20 pt-32">
       <section className="relative w-full max-w-3xl overflow-hidden rounded-[2.4rem_1.35rem_2.4rem_1.35rem] border border-white/10 bg-gradient-to-br from-[#282238]/85 via-[#171722]/90 to-[#101116]/95 px-7 py-14 text-center shadow-[0_30px_100px_rgba(0,0,0,.38)] sm:px-14 sm:py-20">
         <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full bg-violet-400/10 blur-[85px]" />
-        <div className="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-fuchsia-300/[0.07] blur-[80px]" />
+        <div className="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-ram-300/[0.07] blur-[80px]" />
         <div className="relative">
-          <p className="mono-label text-[10px] tracking-[.25em] text-arcane-200">{text.eyebrow}</p>
+          <p className="mono-label text-[10px] tracking-[.25em] text-rem-200">{text.eyebrow}</p>
           <p className="mt-8 font-display text-7xl font-bold tracking-[-.08em] text-white sm:text-9xl">{code}</p>
           <h1 className="mx-auto mt-5 max-w-xl font-display text-3xl font-semibold leading-tight text-white sm:text-4xl">{text.title}</h1>
           <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-slate-300/80 sm:text-base">{text.description}</p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-            <a href="/" className="inline-flex items-center justify-center gap-2 rounded-full bg-arcane-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-arcane-400">
+            <a href="/" className="inline-flex items-center justify-center gap-2 rounded-full bg-rem-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-rem-400">
               <Home className="h-4 w-4" />{text.action}
             </a>
-            {retry && <button type="button" onClick={() => window.location.reload()} className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3 text-sm text-slate-200 transition hover:border-arcane-300/40 hover:text-white">
+            {retry && <button type="button" onClick={() => window.location.reload()} className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3 text-sm text-slate-200 transition hover:border-rem-300/40 hover:text-white">
               <RefreshCw className="h-4 w-4" />{lang === 'es' ? 'Recargar página' : 'Reload page'}
             </button>}
-            {code === '404' && <a href="/projects" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3 text-sm text-slate-200 transition hover:border-arcane-300/40 hover:text-white">
-              <ArrowLeft className="h-4 w-4" />{lang === 'es' ? 'Explorar proyectos' : 'Explore projects'}
+            {code === '404' && <a href="/personajes" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3 text-sm text-slate-200 transition hover:border-rem-300/40 hover:text-white">
+              <ArrowLeft className="h-4 w-4" />{lang === 'es' ? 'Ver personajes' : 'View characters'}
             </a>}
           </div>
-          <p className="mono-label mt-12 text-[9px] tracking-[.22em] text-slate-500">INOCHI NO AIJO · DIGITAL SPACE</p>
+          <p className="mono-label mt-12 text-[9px] tracking-[.22em] text-slate-500">REM & RAM · FANMADE</p>
         </div>
       </section>
     </main>
