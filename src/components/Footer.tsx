@@ -1,47 +1,17 @@
-import { Scale, ShieldCheck } from 'lucide-react';
-import { useLang } from '@/i18n/LangContext';
-
-export default function Footer({ onOpenLegal }: { onOpenLegal: (page: 'terms' | 'privacy') => void }) {
-  const { t } = useLang();
-  const year = new Date().getFullYear();
-
-  return (
-    <footer className="relative px-4 pb-8 pt-8">
-      <div className="mx-auto max-w-5xl">
-        <div className="glass-panel px-8 py-8">
-          <div className="flex flex-col items-center gap-6 md:flex-row md:justify-between">
-            <div className="text-center md:text-left">
-              <p className="font-display font-bold text-white">
-                Inochi<span className="text-arcane-400">NoAijo</span>
-              </p>
-              <p className="mt-1 text-xs text-slate-500">
-                © {year} InochiNoAijo. {t.footer.rights}
-              </p>
-            </div>
-
-            <div className="flex flex-wrap items-center justify-center gap-3">
-              <button
-                onClick={() => onOpenLegal('terms')}
-                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-medium text-slate-300 transition-all duration-300 hover:border-arcane-400/50 hover:text-white"
-              >
-                <Scale className="h-3.5 w-3.5 text-arcane-400" />
-                {t.footer.terms}
-              </button>
-              <button
-                onClick={() => onOpenLegal('privacy')}
-                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-medium text-slate-300 transition-all duration-300 hover:border-arcane-400/50 hover:text-white"
-              >
-                <ShieldCheck className="h-3.5 w-3.5 text-arcane-400" />
-                {t.footer.privacy}
-              </button>
-            </div>
-          </div>
-
-          <div className="mt-6 border-t border-white/5 pt-5 text-center">
-            <p className="text-[11px] text-slate-600">{t.footer.madeWith}</p>
-          </div>
+export default function Footer() {
+  return <footer className="relative px-4 pb-8 pt-10">
+    <div className="mx-auto max-w-6xl rounded-[1.8rem_1.2rem_1.8rem_1.2rem] border border-white/10 bg-[#151923]/85 px-6 py-8 shadow-2xl backdrop-blur-xl sm:px-9">
+      <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p className="font-display text-lg font-bold tracking-tight text-white">REM <span className="text-rem-300">&</span> RAM <span className="ml-1 font-mono text-[9px] font-normal tracking-[.2em] text-slate-400">FANMADE</span></p>
+          <p className="mt-2 max-w-2xl text-xs leading-6 text-slate-400">Proyecto de fans, sin afiliación oficial con Re:Zero, sus autores, editoriales, estudios o titulares de derechos. Los nombres y materiales de terceros pertenecen a sus respectivos propietarios.</p>
         </div>
+        <a href="#main-content" className="shrink-0 rounded-full border border-white/15 px-4 py-2 text-xs text-slate-300 transition hover:border-rem-300/40 hover:text-white">Volver arriba ↑</a>
       </div>
-    </footer>
-  );
+      <div className="mt-6 flex flex-col gap-2 border-t border-white/10 pt-5 text-[10px] text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <span>© {new Date().getFullYear()} Rem & Ram FanMade. Proyecto no oficial.</span>
+        <span>Hecho por fans, con respeto a la obra original.</span>
+      </div>
+    </div>
+  </footer>;
 }
